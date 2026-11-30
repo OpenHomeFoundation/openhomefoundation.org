@@ -354,7 +354,7 @@ export async function getByOthers(sort: ByOthersSort = "newest"): Promise<ByOthe
 export async function getFeaturedByOthers(): Promise<ByOthersEntry[]> {
   return (await getByOthers())
     .filter((e) => e.data.featured)
-    .sort((a, b) => a.data.featured! - b.data.featured!);
+    .sort((a, b) => (b.data.year ?? 0) - (a.data.year ?? 0) || a.data.featured! - b.data.featured!);
 }
 
 export function paginate<T>(entries: T[], pageSize: number): T[][] {
