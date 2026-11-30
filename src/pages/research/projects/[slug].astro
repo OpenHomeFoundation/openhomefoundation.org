@@ -214,7 +214,7 @@ const jsonLd = [
                         <footer>{finding.data.quote.by}</footer>
                       </blockquote>
                     )}
-                    {finding.data.chart && <Figure finding={finding} source={title} link={findingLinks[i]} />}
+                    {finding.data.chart && <Figure finding={finding} link={findingLinks[i]} />}
                   </article>
                 ))}
                 {statsLink && (

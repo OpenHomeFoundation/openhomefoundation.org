@@ -4,11 +4,10 @@ import ResearchLink from "./ResearchLink.astro";
 
 interface Props {
   finding: Finding;
-  source: string;
   link?: { label: string; url: string };
 }
 
-const { finding, source, link } = Astro.props;
+const { finding, link } = Astro.props;
 const { provenance } = finding.data;
 const chart = finding.data.chart!;
 
@@ -23,7 +22,7 @@ const summary =
       ? `${chart.title}: ${chart.parts.map((p) => `${p.label} ${approx}${shown(p)}`).join(", ")}`
       : undefined;
 
-const provenanceParts = [provenance.question, provenance.responseType, source].filter(Boolean);
+const provenanceText = [provenance.question, provenance.responseType].filter(Boolean).join(" · ");
 ---
 
 {
@@ -34,7 +33,7 @@ const provenanceParts = [provenance.question, provenance.responseType, source].f
           <figcaption>{item.title}</figcaption>
           <p class="figure-number-value">{item.value}</p>
           <p class="figure-number-label">{item.label}</p>
-          <p class="figure-provenance">{provenanceParts.join(" · ")}</p>
+          {provenanceText && <p class="figure-provenance">{provenanceText}</p>}
         </figure>
       ))}
     </div>
@@ -52,7 +51,7 @@ const provenanceParts = [provenance.question, provenance.responseType, source].f
           </li>
         ))}
       </ul>
-      <figcaption class="figure-provenance">{provenanceParts.join(" · ")}</figcaption>
+      {provenanceText && <figcaption class="figure-provenance">{provenanceText}</figcaption>}
     </figure>
   )
 }
@@ -122,7 +121,7 @@ const provenanceParts = [provenance.question, provenance.responseType, source].f
       </div>
 
       <div class="figure-footer">
-        <p class="figure-provenance">{provenanceParts.join(" · ")}</p>
+        {provenanceText && <p class="figure-provenance">{provenanceText}</p>}
         {link && <ResearchLink href={link.url}>{link.label}</ResearchLink>}
       </div>
     </figure>
