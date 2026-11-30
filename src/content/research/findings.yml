@@ -71,7 +71,7 @@
   heading: "Privacy drives change"
   text: "Participants described privacy as a key reason for removing devices, replacing services, or leaving whole ecosystems, often after losing trust in cloud accounts or fearing lock-in. What felt acceptable at first was reconsidered later, especially after life events such as a partner moving in or a child being born, or as political news made data practices feel more consequential."
   quote:
-    text: "The fact that all my life is tied to one single account that I don't have control over [...] started eroding my trust in Google."
+    text: "The fact that all my life is tied to one single account that I don’t have control over [...] started eroding my trust in Google."
     by: "Participant"
   provenance: {}
 
@@ -79,7 +79,7 @@
   project: private-smart-home-study
   order: 2
   headline: "Privacy is a trade-off, not the goal"
-  text: "People start a smart home for automation, convenience, or monitoring, and align it with privacy later. They rated their own setups as fairly private, but kept some cloud services for convenience and accepted 'good enough' rather than complete control. Privacy work felt effortful and unrewarding, and some worried about being seen as paranoid."
+  text: "People start a smart home for automation, convenience, or monitoring, and align it with privacy later. They rated their own setups as fairly private, but kept some cloud services for convenience and accepted ‘good enough’ rather than complete control. Privacy work felt effortful and unrewarding, and some worried about being seen as paranoid."
   glance: { value: "7.2 / 10", label: "average privacy participants gave their own smart home" }
   quote:
     text: "The only way to be 100% secure is to be disconnected."
@@ -114,14 +114,14 @@
   order: 1
   headline: "Every participant hit the same three blockers"
   heading: "Three problems stopped everyone"
-  text: "All eight participants couldn't find the Features tab to add controls like brightness, were stopped by raw markdown in the title card, and found nothing when searching for their devices in the card picker. Four also opened a device's info panel by mistake and changed their real lights while thinking they were configuring a card."
-  glance: { value: "8 of 8", label: "couldn't find where to add controls to a card" }
+  text: "All eight participants couldn’t find the Features tab to add controls like brightness, were stopped by raw markdown in the title card, and found nothing when searching for their devices in the card picker. Four also opened a device’s info panel by mistake and changed their real lights while thinking they were configuring a card."
+  glance: { value: "8 of 8", label: "couldn’t find where to add controls to a card" }
   chart:
     type: bars
     title: "How many participants hit each problem"
     subtitle: "Out of 8 participants"
     items:
-      - { label: "Couldn't find the Features tab", value: 100, display: "8/8" }
+      - { label: "Couldn’t find the Features tab", value: 100, display: "8/8" }
       - { label: "Blocked by markdown in the title card", value: 100, display: "8/8" }
       - { label: "Found nothing browsing by card type", value: 100, display: "8/8" }
       - { label: "Confused Interactions with Features", value: 87.5, display: "7/8" }
@@ -138,7 +138,7 @@
   headline: "People look for their devices, not card types"
   text: "Participants searched for “lamp,” “AC,” or “ceiling light,” but the default card picker is organized by card type. Once they found the option to pick by device (By entity), they used it every time and praised it, which suggests a simple change of default."
   quote:
-    text: "I'm going back to By Entity selection because that always seems to work."
+    text: "I’m going back to By Entity selection because that always seems to work."
     by: "Participant"
   provenance: {}
 
@@ -173,13 +173,13 @@
   project: energy-management
   order: 2
   headline: "People want lower bills without endless tweaking"
-  text: "Optimizers look for a practical balance between environmental impact and cost, using energy dashboards, heating control, and tariff automations, and avoiding anything that feels unreliable. One of their biggest frustrations is not being able to see exactly how much they've saved, because factors like the weather get in the way."
+  text: "Optimizers look for a practical balance between environmental impact and cost, using energy dashboards, heating control, and tariff automations, and avoiding anything that feels unreliable. One of their biggest frustrations is not being able to see exactly how much they’ve saved, because factors like the weather get in the way."
   provenance: {}
 
 - id: energy-suggestions
   project: energy-management
   order: 3
-  headline: "Charts aren't enough: People want suggestions"
+  headline: "Charts aren’t enough: People want suggestions"
   text: "In testing, people found comparisons of cost between two periods the most useful, and wanted plain explanations instead of interpreting charts themselves. That led to impact cards, which say what happened, why it matters, and what to do next."
   quote:
     text: "System provides the information, but suggests nothing."

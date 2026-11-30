@@ -53,11 +53,11 @@ Records it couldn't read get `fulltext.status: "unavailable"` and stay PENDING.
 
 ## 3. Screen the PENDING records (judgement)
 
-Work through the JSON in batches (read it with `jq` or a short script, never all at once). For each PENDING record, apply the judgement parts of Steps 2, 3 and 5 and fill `decision`, `reason_codes`, `label`, `relevance`, `domain`, `quality_basis`, `summary` and `reviewer_note`. Don't reopen mechanical EXCLUDE records.
+Work through the JSON in batches (read it with `jq` or a short script, never all at once). For each PENDING record, apply the judgement parts of Steps 2, 3 and 5 and fill `decision`, `reason_codes`, `label`, `relevance`, `domain`, `quality_basis`, `summary` and `reviewer_note`. Don't reopen mechanical EXCLUDE records. Write `summary` with curly quotes and apostrophes (’ ‘ “ ”), never straight ones, because it is shown on the site.
 
 - **`fulltext.status: "read"`** (two or more mentions): use `fulltext.sections` and `fulltext.snippets` for Step 2a (is it our product?) and 2b (is a mention in the methods or setup, whatever the section is called?). Section labels are a best guess from headings, so read the snippets. All mentions in background, related work or conclusions: X-MENTION.
 - **`fulltext.status: "unavailable"`**: decide from the record when it settles the question. `matched_in: "full text only"` with no sign in the title, venue or abstract that the product was studied or used: X-MENTION, note "full-text-only match". An abstract that shows the term means something else (a generic "smart home assistant", Alexa): X-NOTOHF. An abstract that says the work is built on, runs on or evaluates the product: carry on as if Step 2b passed, and start `reviewer_note` with "Abstract only: no open copy to count mentions." (the abstract-only rule in Step 2b). No abstract, or it doesn't say how the product is used: MANUAL REVIEW M-UNCLEAR, giving the reviewer the DOI to check.
-- **Theses** (`quality_basis: "Thesis"`): find the degree level from the record, abstract, title page or repository page. PhD sets `label: "PhD thesis"`; master's sets `label: "Master's thesis"`; bachelor's or applied-sciences final project is X-STUDENT; not found is X-DEGREE.
+- **Theses** (`quality_basis: "Thesis"`): find the degree level from the record, abstract, title page or repository page. PhD sets `label: "PhD thesis"`; master's sets `label: "Master’s thesis"`; bachelor's or applied-sciences final project is X-STUDENT; not found is X-DEGREE.
   - Only trust a degree level that is stated outright. Don't infer it from a thesis type or national convention (for example a Portuguese "Dissertação"): that is X-DEGREE.
   - A Greek "Diploma Thesis" counts as a bachelor's: X-STUDENT.
 - **Book chapters**: a chapter in an academic volume gets `quality_basis: "Book chapter"`. A conference paper published as a chapter in a proceedings series isn't one: judge the conference, which is X-VENUE unless it is in 4a. Iterative International Publishers (IIP Series) is X-PREDATORY; the script flags it (`PREDATORY_PUBLISHERS`).
@@ -91,7 +91,7 @@ After sign-off, add each approved record to `by-others.yml`, which has no sectio
 | authors | `authors`: "Surname, I., Surname, I., et al." (first three, then et al.) |
 | institutions | `institution`: first author's institution, if any |
 | publication_type | `type`: `thesis` for PhD and master's theses, otherwise `paper` |
-| label | `label`: "PhD thesis" or "Master's thesis" (theses only; shown as the type pill) |
+| label | `label`: "PhD thesis" or "Master’s thesis" (theses only; shown as the type pill) |
 | products | `uses`: Home Assistant, ZHA, Z-Wave JS and hardware → `home-assistant`; ESPHome → `esphome`; Voice stack → `piper`; Music Assistant → `other` |
 | domain | `fields`: HCI → `hci`; Privacy and security → `security-monitoring`; Energy → `energy`; Software / Systems and IoT → `systems-software`; Health and accessibility → `health-care` or `accessibility`; voice and language work → `voice-language` |
 | doi, open_access_url | `links`: `{ label: "Paper", url: <doi url> }`, plus `{ label: "Free copy", url: ... }` if different; `openAccess: true` when there's a free copy |

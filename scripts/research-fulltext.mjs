@@ -163,7 +163,7 @@ for (const [n, [r, i]] of todo.entries()) {
       else tally.mention++;
     } else {
       if (degree === "PhD") r.label = "PhD thesis";
-      if (degree === "master's") r.label = "Master's thesis";
+      if (degree === "master's") r.label = "Master’s thesis";
       tally.check++;
     }
   }

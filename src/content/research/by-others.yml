@@ -27,14 +27,14 @@
   added: 2026-11-26
   collectedFrom: automated
   type: thesis
-  label: "Master's thesis"
+  label: "Master’s thesis"
   authors: "Alves, J. D. P."
   venue: "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)"
   institution: "Universidade Politécnica de Viana do Castelo"
   fields: [security-monitoring]
   uses: [home-assistant, esphome]
   openAccess: true
-  summary: "A master's thesis that tests the security of smart home protocols such as Zigbee, Z-Wave, Wi-Fi and Bluetooth in a realistic home testbed. A Home Assistant controller on a Raspberry Pi ties the real devices together for the attacks and analysis."
+  summary: "A master’s thesis that tests the security of smart home protocols such as Zigbee, Z-Wave, Wi-Fi and Bluetooth in a realistic home testbed. A Home Assistant controller on a Raspberry Pi ties the real devices together for the attacks and analysis."
   links:
     - { label: "Thesis", url: "http://repositorio.ipvc.pt/bitstream/20.500.11960/4839/1/Joel_Alves.pdf" }
   notes: "Full text: 33 exact mentions in the body."
@@ -119,7 +119,7 @@
   fields: [hci]
   uses: [home-assistant]
   openAccess: true
-  summary: "Explores 'ambient frictions': a flickering light and a scent sprayer at home that nudge people away from habitual phone use where it happens. Both prototypes are triggered through Home Assistant."
+  summary: "Explores ‘ambient frictions’: a flickering light and a scent sprayer at home that nudge people away from habitual phone use where it happens. Both prototypes are triggered through Home Assistant."
   links:
     - { label: "Paper", url: "https://doi.org/10.1145/3731459.3801731" }
   notes: "Abstract only: no open copy to count mentions; abstract says the product is used."
@@ -132,7 +132,7 @@
   type: paper
   authors: "Pardo-Pina, S., Germer, J., Suay, R., et al."
   venue: "Smart Agricultural Technology"
-  institution: "Universitat de Miguel Hernández d'Elx"
+  institution: "Universitat de Miguel Hernández d’Elx"
   fields: [systems-software]
   uses: [home-assistant]
   openAccess: true
@@ -187,7 +187,7 @@
   fields: [security-monitoring]
   uses: [home-assistant, esphome]
   openAccess: true
-  summary: "Presents Anota, a tool that finds business-logic security bugs in web applications from developers' annotations. Home Assistant Core is one of the open-source projects it was tested on."
+  summary: "Presents Anota, a tool that finds business-logic security bugs in web applications from developers’ annotations. Home Assistant Core is one of the open-source projects it was tested on."
   links:
     - { label: "Paper", url: "https://doi.org/10.14722/ndss.2026.240938" }
   notes: "Full text: 3 exact mentions in the body. Home Assistant Core is one of six evaluation projects."
@@ -250,14 +250,14 @@
   added: 2026-11-26
   collectedFrom: automated
   type: thesis
-  label: "Master's thesis"
+  label: "Master’s thesis"
   authors: "Gummesson, E."
   venue: "Lund University Publications Student Papers (Lund University)"
   institution: "Lund University"
   fields: [systems-software]
   uses: [home-assistant]
   openAccess: true
-  summary: "A master's thesis that builds a low-cost presence sensor able to tell whether someone is in a room even when they sit still. The prototype is compared with commercial sensors, read through Home Assistant, as the reference."
+  summary: "A master’s thesis that builds a low-cost presence sensor able to tell whether someone is in a room even when they sit still. The prototype is compared with commercial sensors, read through Home Assistant, as the reference."
   links:
     - { label: "Thesis", url: "https://lup.lub.lu.se/student-papers/record/9239490/file/9239503.pdf" }
   notes: "Full text: 3 exact mentions in the body."
@@ -386,7 +386,7 @@
   added: 2026-11-26
   collectedFrom: automated
   type: thesis
-  label: "Master's thesis"
+  label: "Master’s thesis"
   authors: "Konduri, S."
   venue: "University of Vienna"
   fields: [energy]
@@ -403,14 +403,14 @@
   added: 2026-11-26
   collectedFrom: automated
   type: thesis
-  label: "Master's thesis"
+  label: "Master’s thesis"
   authors: "Lachman, I."
   venue: "Brno University of Technology Digital Library (Brno University of Technology)"
   institution: "Brno University of Technology"
   fields: [systems-software]
   uses: [home-assistant, esphome]
   openAccess: true
-  summary: "A master's thesis that designs a module to heat and cool a mattress. The controller runs ESPHome and connects to Home Assistant, which also supplies room temperature history used to set the requirements."
+  summary: "A master’s thesis that designs a module to heat and cool a mattress. The controller runs ESPHome and connects to Home Assistant, which also supplies room temperature history used to set the requirements."
   links:
     - { label: "Thesis", url: "https://dspace.vut.cz/bitstreams/e84902e3-a9a9-4f9a-86da-b8e77a8d4d2f/download" }
   notes: "Full text: 4 exact mentions in the body."
@@ -444,7 +444,7 @@
   fields: [health-care, voice-language]
   uses: [piper]
   openAccess: true
-  summary: "Studies how bilingual Turkish-German older adults respond to a social robot for reminiscence that can speak either language. The robot's speech is generated with Piper text-to-speech."
+  summary: "Studies how bilingual Turkish-German older adults respond to a social robot for reminiscence that can speak either language. The robot’s speech is generated with Piper text-to-speech."
   links:
     - { label: "Paper", url: "https://doi.org/10.1145/3821402.3830142" }
   notes: "Full text: 4 exact mentions in the body."
@@ -558,13 +558,13 @@
   added: 2026-11-26
   collectedFrom: automated
   type: thesis
-  label: "Master's thesis"
+  label: "Master’s thesis"
   authors: "Teixeira, R. N."
   venue: "Portuguese National Funding Agency for Science, Research and Technology (RCAAP Project by FCT)"
   fields: [energy]
   uses: [home-assistant]
   openAccess: true
-  summary: "A master's thesis that builds GreenShift, a Home Assistant component that turns energy monitoring into a game with personalised challenges and AI-timed nudges. Tests in labs and homes showed real cuts in power use when people engaged with it."
+  summary: "A master’s thesis that builds GreenShift, a Home Assistant component that turns energy monitoring into a game with personalised challenges and AI-timed nudges. Tests in labs and homes showed real cuts in power use when people engaged with it."
   links:
     - { label: "Thesis", url: "https://repositorio-aberto.up.pt/bitstream/10216/175500/2/786388.pdf" }
   notes: "Full text: 11 exact mentions in the body. Title page states 'Mestrado em Engenharia Informática e Computação' (master's)."
@@ -612,7 +612,7 @@
   institution: "International Burch University"
   fields: [energy]
   uses: [home-assistant]
-  summary: "Brings solar inverter data into the home locally with a custom circuit board, instead of relying on the manufacturer's cloud. Home Assistant uses the solar production data so devices can react to it in real time."
+  summary: "Brings solar inverter data into the home locally with a custom circuit board, instead of relying on the manufacturer’s cloud. Home Assistant uses the solar production data so devices can react to it in real time."
   links:
     - { label: "Paper", url: "https://doi.org/10.1109/hsi70218.2026.11773184" }
   notes: "Abstract only: no open copy to count mentions; abstract says the product is used."
@@ -697,7 +697,7 @@
   fields: [security-monitoring]
   uses: [home-assistant]
   openAccess: true
-  summary: "Studies how people feel about home automations that use location data, using participants' real automations from Amazon Alexa, Google Home and Home Assistant. Concern varied by platform, with Home Assistant automations raising fewer worries."
+  summary: "Studies how people feel about home automations that use location data, using participants’ real automations from Amazon Alexa, Google Home and Home Assistant. Concern varied by platform, with Home Assistant automations raising fewer worries."
   links:
     - { label: "Paper", url: "https://doi.org/10.56553/popets-2026-0018" }
     - { label: "Free copy", url: "https://petsymposium.org/popets/2026/popets-2026-0018.pdf" }
@@ -932,7 +932,7 @@
   institution: "TOBB University of Economics and Technology"
   fields: [systems-software]
   uses: [home-assistant]
-  summary: "Reverse-engineers the encrypted protocol of some heat pumps and replaces a Bluetooth thermometer's cloud firmware, so both work locally. The result is a single smart thermostat running entirely inside Home Assistant."
+  summary: "Reverse-engineers the encrypted protocol of some heat pumps and replaces a Bluetooth thermometer’s cloud firmware, so both work locally. The result is a single smart thermostat running entirely inside Home Assistant."
   links:
     - { label: "Paper", url: "https://doi.org/10.1109/melecon64486.2026.11418867" }
   notes: "Abstract only: no open copy to count mentions; abstract says the product is used."
@@ -1084,7 +1084,7 @@
   institution: "Vellore Institute of Technology University"
   fields: [systems-software]
   uses: [home-assistant]
-  summary: "Builds a smart home command system that uses a language model grounded in a live map of the home's devices, to handle vague or compound spoken commands. A proof of concept controls devices through Home Assistant."
+  summary: "Builds a smart home command system that uses a language model grounded in a live map of the home’s devices, to handle vague or compound spoken commands. A proof of concept controls devices through Home Assistant."
   links:
     - { label: "Paper", url: "https://doi.org/10.1109/raeeucci67649.2026.11504948" }
   notes: "Abstract only: no open copy to count mentions; abstract says the product is used."
@@ -1095,13 +1095,13 @@
   added: 2026-11-26
   collectedFrom: automated
   type: thesis
-  label: "Master's thesis"
+  label: "Master’s thesis"
   authors: "Rueda, A."
   venue: "O2 - Repositori Institucional (Universitat Oberta de Catalunya)"
   fields: [systems-software]
   uses: [home-assistant, esphome]
   openAccess: true
-  summary: "A master's thesis that designs the Stoolie, a cheap, low-power sensor that reports whether an appliance is on or off. It runs ESPHome on an ESP32 and plugs into Home Assistant, so existing appliances can be monitored without replacing them."
+  summary: "A master’s thesis that designs the Stoolie, a cheap, low-power sensor that reports whether an appliance is on or off. It runs ESPHome on an ESP32 and plugs into Home Assistant, so existing appliances can be monitored without replacing them."
   links:
     - { label: "Thesis", url: "https://hdl.handle.net/10609/154911" }
   notes: "Full text: 117 exact mentions in the body."
@@ -1152,7 +1152,7 @@
   fields: [health-care]
   uses: [home-assistant]
   openAccess: true
-  summary: "Proposes a formal checking method that monitors the daily activities of older adults living alone and flags unusual patterns. In the field deployment, Home Assistant collected data from Zigbee sensors in participants' homes."
+  summary: "Proposes a formal checking method that monitors the daily activities of older adults living alone and flags unusual patterns. In the field deployment, Home Assistant collected data from Zigbee sensors in participants’ homes."
   links:
     - { label: "Paper", url: "https://doi.org/10.1109/jsen.2025.3635781" }
   notes: "Full text: 3 exact mentions in the body. Section labels in the extracted text are wrong; snippets show Home Assistant used for data acquisition in the deployment."
@@ -1296,7 +1296,7 @@
   collectedFrom: curated
   type: paper
   authors: "Schenkluhn, M., Knierim, M. T., Kiss, F., & Weinhardt, C."
-  venue: "Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems (CHI '24)"
+  venue: "Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems (CHI ’24)"
   institution: "Karlsruhe Institute of Technology"
   fields: [hci]
   uses: [home-assistant]
@@ -1346,7 +1346,7 @@
   collectedFrom: curated
   type: paper
   authors: "Woźniak, M. P., Vöge, S., Krüger, R., Müller, H., Koelle, M., & Boll, S."
-  venue: "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (CHI '23)"
+  venue: "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems (CHI ’23)"
   institution: "Carl von Ossietzky Universität Oldenburg"
   fields: [hci]
   uses: [home-assistant]

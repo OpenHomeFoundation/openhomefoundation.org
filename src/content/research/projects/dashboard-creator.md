@@ -16,12 +16,12 @@ method:
     - { label: "Who", value: "Not the main Home Assistant admin at home" }
     - { label: "Format", value: "Screen sharing, thinking aloud" }
     - { label: "Pilots", value: "2, one kept in the results" }
-  limitations: "Having eight participants, all in the EU, allowed us to find some of the biggest problems with the Dashboard Creator, but couldn't point to how commonly those issues occurred. In addition, the researcher stepped in with hints when people got stuck, so without help some participants might have given up. Lastly, the two behaviour patterns we saw (explorers and achievers) are tendencies from a small group, not validated profiles."
+  limitations: "Having eight participants, all in the EU, allowed us to find some of the biggest problems with the Dashboard Creator, but couldn’t point to how commonly those issues occurred. In addition, the researcher stepped in with hints when people got stuck, so without help some participants might have given up. Lastly, the two behaviour patterns we saw (explorers and achievers) are tendencies from a small group, not validated profiles."
 notes: "Doc says the study is still running; the wiki has findings synthesized in June 2026. Confirm status."
 ---
 
 We ran moderated usability tests with eight people who use a
-smart home but aren't the main Home Assistant admin in their household, and
+smart home but aren’t the main Home Assistant admin in their household, and
 who had never created a dashboard.
 
 Participants shared their screens and talked through what they were doing as

@@ -100,7 +100,7 @@ Only work written in English qualifies. Check the language field in the OpenAlex
 | Workshop paper | Skip Step 4; go to Step 5. Quality basis: "Workshop paper". |
 | Book chapter in an academic volume | Skip Step 4; go to Step 5. Quality basis: "Book chapter". |
 | PhD thesis or dissertation from a university | Skip Step 4; go to Step 5. Set label to "PhD thesis". Quality basis: "Thesis". |
-| Master's thesis from a university (MSc, MA, MEng or similar) | Skip Step 4; go to Step 5. Set label to "Master's thesis". Quality basis: "Thesis". |
+| Master's thesis from a university (MSc, MA, MEng or similar) | Skip Step 4; go to Step 5. Set label to "Master’s thesis". Quality basis: "Thesis". |
 | Thesis with no degree level stated | Check the title page and the university repository record. If the level is found, apply the matching row. If not: EXCLUDE, code X-DEGREE. |
 | Preprint (arXiv, SSRN, OSF, TechRxiv, Research Square, bioRxiv, a university repository copy with no venue) | Look for a published version: check the other locations in the OpenAlex record, search the exact title, and check the preprint page for a DOI or "published in" note. If found, screen the published version from Step 3 onward and put the preprint link in open_access_url. If not found: EXCLUDE, code X-PREPRINT. |
 | Bachelor's thesis, coursework, student project, internship report | EXCLUDE, code X-STUDENT. |
@@ -319,7 +319,7 @@ The agent returns one record per candidate, including excluded ones, so reviewer
 | venue | Full journal or conference name; for theses, the university | Yes |
 | venue_openalex_id | OpenAlex source ID of the paper's primary location | No |
 | publication_type | Journal article, conference paper, short paper, workshop paper, book chapter, Master's thesis or PhD thesis | Yes |
-| label | Exactly "Master's thesis" or "PhD thesis" for theses; empty for everything else | Yes, as a visible tag on the entry |
+| label | Exactly "Master’s thesis" or "PhD thesis" for theses; empty for everything else | Yes, as a visible tag on the entry |
 | doi | DOI, written as https://doi.org/... | Yes, as the main link |
 | open_access_url | Link to a free copy, if one exists, including the preprint of a published paper | Yes |
 | products | Tags from the Scope table | Yes, as filters |
