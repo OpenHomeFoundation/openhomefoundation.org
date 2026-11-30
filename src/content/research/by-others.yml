@@ -1269,11 +1269,10 @@
   institution: "University of Sharjah"
   fields: [energy]
   uses: [home-assistant]
-  featured: 7
   summary: "Connects Home Assistant to large language models through the Model Context Protocol, so people can monitor and control the devices in a 3D model of a smart campus by asking in plain language. A case study uses it to follow energy use."
   links:
     - { label: "Paper", url: "https://doi.org/10.1109/isgtmiddleeast65737.2025.11314322" }
-  notes: "Featured candidate from the copy doc. Step 4: check CORE rank for ISGT Middle East."
+  notes: "Taken off Featured in review (2026-11-30). Step 4: check CORE rank for ISGT Middle East."
 
 - id: chatgpt-visually-impaired
   title: "ChatGPT for Visually Impaired and Blind"
