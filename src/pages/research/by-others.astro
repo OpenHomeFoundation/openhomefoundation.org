@@ -5,15 +5,12 @@ import ResearchHero from "../../components/research/ResearchHero.astro";
 import ResearchSubnav from "../../components/research/ResearchSubnav.astro";
 import ResearchLink from "../../components/research/ResearchLink.astro";
 import PublicationRow from "../../components/research/PublicationRow.astro";
-import Badge from "../../components/research/Badge.astro";
 import {
   FIELD_LABELS,
   PROJECT_LABELS,
   getByOthers,
   getFeaturedByOthers,
   getFilterFacets,
-  getProjectMaterials,
-  getProjects,
 } from "../../lib/research";
 import { RESEARCH_EMAIL, RESEARCH_LINKS } from "../../lib/research-links";
 
@@ -22,13 +19,6 @@ const PAGE_SIZE = 10;
 const entries = await getByOthers();
 const facets = getFilterFacets(entries);
 const featured = await getFeaturedByOthers();
-
-const ourDatasets = [];
-for (const project of await getProjects()) {
-  const { primary } = await getProjectMaterials(project);
-  if (primary) ourDatasets.push({ project, dataset: primary });
-}
-ourDatasets.sort((a, b) => b.dataset.date.getTime() - a.dataset.date.getTime());
 
 const TYPE_FILTER_LABELS: Record<string, string> = {
   paper: "Scientific paper",
@@ -82,7 +72,7 @@ const why = [
 
 const subnav = [
   { href: "#why", label: "Why researchers use it" },
-  ...(featured.length || ourDatasets.length ? [{ href: "#featured", label: "Featured research" }] : []),
+  ...(featured.length ? [{ href: "#featured", label: "Featured research" }] : []),
   ...(entries.length ? [{ href: "#publications", label: "Publications" }] : []),
   { href: "#submit", label: "Add your research" },
 ];
@@ -120,7 +110,7 @@ const subnav = [
   </section>
 
   {
-    (featured.length > 0 || ourDatasets.length > 0) && (
+    featured.length > 0 && (
       <section id="featured" class="research-section">
         <div class="container">
           <p class="research-eyebrow">Featured</p>
@@ -132,28 +122,6 @@ const subnav = [
           <ul class="publication-list featured-list">
             {featured.map((entry) => (
               <PublicationRow variant="others" entry={entry} featured />
-            ))}
-            {ourDatasets.map(({ project, dataset }) => (
-              <li class="publication-row others">
-                <div class="publication-meta">
-                  <span class="publication-date">{dataset.date.getUTCFullYear()}</span>
-                </div>
-                <div class="publication-body">
-                  <div class="publication-badges">
-                    <Badge tone="dark">Our dataset</Badge>
-                    <Badge>Dataset</Badge>
-                    <Badge>Home Assistant</Badge>
-                  </div>
-                  <h3 class="publication-title">{project.data.title}</h3>
-                  {dataset.description && <p class="publication-summary">{dataset.description}</p>}
-                  <p class="publication-details">
-                    {["Open Home Foundation", dataset.host].filter(Boolean).join(" · ")}
-                  </p>
-                </div>
-                <div class="publication-actions">
-                  <ResearchLink href={`/research/projects/${project.id}/`}>View project</ResearchLink>
-                </div>
-              </li>
             ))}
           </ul>
         </div>
