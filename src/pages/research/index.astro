@@ -68,46 +68,51 @@ const subnav = [
   <div class="research-band">
     <section id="approach" class="research-section">
       <div class="container">
-        <div class="grid approach-header">
+        <div class="grid approach-layout">
           <div class="col-s-12 col-l-5">
-            <p class="research-eyebrow">Our approach</p>
-            <h2>How we do research</h2>
+            <div class="approach-intro">
+              <p class="research-eyebrow">Our approach</p>
+              <h2>How we do research</h2>
+              <p class="research-intro">
+                The same principles we fight for in the smart home – privacy, choice, and sustainability – shape how we
+                study it, and how we treat the data people share with us.
+              </p>
+              <p class="approach-links-title" id="approach-links-title">Learn more</p>
+              <ul class="approach-links" aria-labelledby="approach-links-title">
+                <li>
+                  <ResearchLink href="/user-research-agreement/">User research agreement</ResearchLink>
+                </li>
+                <li>
+                  <ResearchLink href="/blog/home-assistant-survey-dataset/">Why we publish our data</ResearchLink>
+                </li>
+                <li>
+                  <ResearchLink href={RESEARCH_LINKS.userResearchRepo}>Our research on GitHub</ResearchLink>
+                </li>
+                <li>
+                  <ResearchLink href={RESEARCH_LINKS.userResearchWiki}>Research wiki</ResearchLink>
+                </li>
+              </ul>
+            </div>
           </div>
           <div class="col-s-12 col-l-7">
-            <p class="research-intro mb-24">
-              The same principles we fight for in the smart home – privacy, choice, and sustainability – shape how we
-              study it, and how we treat the data people share with us.
-            </p>
-            <ul class="approach-links">
-              <li>
-                <ResearchLink href="/user-research-agreement/">User research agreement</ResearchLink>
-              </li>
-              <li>
-                <ResearchLink href="/blog/home-assistant-survey-dataset/">Why we publish our data</ResearchLink>
-              </li>
-              <li>
-                <ResearchLink href={RESEARCH_LINKS.userResearchRepo}>Our research on GitHub</ResearchLink>
-              </li>
-              <li>
-                <ResearchLink href={RESEARCH_LINKS.userResearchWiki}>Research wiki</ResearchLink>
-              </li>
-            </ul>
+            <ol class="principles">
+              {
+                principles.map((p) => (
+                  <li>
+                    <span class="principle-icon" aria-hidden="true">
+                      <Icon name={p.icon} />
+                    </span>
+                    <div>
+                      <h3>{p.title}</h3>
+                      <p class="principle-tagline">{p.tagline}</p>
+                      <p>{p.text}</p>
+                    </div>
+                  </li>
+                ))
+              }
+            </ol>
           </div>
         </div>
-        <ul class="principles">
-          {
-            principles.map((p) => (
-              <li>
-                <span class="principle-icon" aria-hidden="true">
-                  <Icon name={p.icon} />
-                </span>
-                <h3>{p.title}</h3>
-                <p class="principle-tagline">{p.tagline}</p>
-                <p>{p.text}</p>
-              </li>
-            ))
-          }
-        </ul>
         <div class="data-callout">
           <div>
             <p class="research-eyebrow">Contribute data</p>

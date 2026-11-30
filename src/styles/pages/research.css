@@ -332,70 +332,75 @@
   padding-top: 0;
 }
 
-.approach-header {
-  margin-bottom: 56px;
+.approach-layout {
+  row-gap: 48px;
+  margin-bottom: 64px;
+}
+
+@media (min-width: 992px) {
+  .approach-intro {
+    position: sticky;
+    top: 136px;
+    padding-right: 32px;
+  }
+}
+
+.approach-intro h2 {
+  margin-bottom: 16px;
+}
+
+.approach-links-title {
+  margin: 40px 0 4px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(237, 236, 237, 0.75);
 }
 
 .approach-links {
   list-style: none;
   padding: 0;
   margin: 0;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+}
+
+.approach-links li {
+  border-bottom: 1px solid rgba(237, 236, 237, 0.2);
 }
 
 .approach-links a {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 6px;
-  padding: 10px 18px;
-  border: 1px solid rgba(237, 236, 237, 0.4);
-  border-radius: 40px;
-  text-decoration: none;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
   font-weight: 500;
-  font-size: 15px;
-  transition: background-color 0.2s;
+  font-size: 16px;
+  text-decoration: none;
+  transition: color 0.2s;
 }
 
 .approach-links a:hover,
 .approach-links a:focus-visible {
-  background: rgba(237, 236, 237, 0.1);
+  color: var(--light-blue-color);
 }
 
 .principles {
   list-style: none;
-  margin: 0 0 56px;
+  margin: 0;
   padding: 0;
-  display: grid;
-  gap: 40px 48px;
-}
-
-@media (min-width: 768px) {
-  .principles {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (min-width: 1200px) {
-  .principles {
-    grid-template-columns: repeat(3, 1fr);
-  }
+  border-top: 1px solid rgba(237, 236, 237, 0.2);
 }
 
 .principles li {
   display: grid;
   grid-template-columns: 40px 1fr;
-  column-gap: 14px;
-  align-content: start;
-}
-
-.principles li > p {
-  grid-column: 1 / -1;
+  column-gap: 20px;
+  padding: 28px 0;
+  border-bottom: 1px solid rgba(237, 236, 237, 0.2);
 }
 
 .principle-icon {
-  align-self: start;
   display: grid;
   place-items: center;
   width: 40px;
@@ -422,11 +427,12 @@
 .principles p {
   font-size: 16px;
   line-height: 1.55;
+  margin: 0;
   color: rgba(237, 236, 237, 0.75);
 }
 
 .principles .principle-tagline {
-  margin: 16px 0 6px;
+  margin: 4px 0 8px;
   font-weight: 500;
   color: var(--light-blue-color);
 }
