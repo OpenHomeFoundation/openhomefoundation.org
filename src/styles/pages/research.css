@@ -190,7 +190,7 @@
   overflow-x: auto;
   scrollbar-width: none;
   white-space: nowrap;
-  font-size: 14px;
+  font-size: 12px;
   background: rgba(237, 236, 237, 0.9);
   backdrop-filter: blur(10px);
   border-top: 1px solid rgba(9, 41, 59, 0.08);
@@ -206,6 +206,7 @@
   padding: 6px 12px;
   border-radius: 40px;
   text-decoration: none;
+  font-weight: 300;
   color: var(--secondary-text-color);
   transition:
     background-color 0.2s,
@@ -220,7 +221,7 @@
 .research-subnav a[aria-current] {
   background: var(--white-color);
   color: var(--primary-text-color);
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .research-subnav .research-subnav-toggle {
