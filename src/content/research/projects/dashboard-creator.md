@@ -1,7 +1,7 @@
 ---
 title: "Getting to know the Dashboard Creator"
 summary: "We watched eight people build their first Home Assistant dashboard, to see where the editor helps them and where it gets in the way."
-standfirst: "Can someone who has never built a dashboard make one in Home Assistant? We watched eight people try, and found the moments that stop new users, and how quickly they recover."
+standfirst: "Can someone who has never built a dashboard make one in Home Assistant? We observed eight people try, and found the moments that stop new users, and how quickly they recover."
 status: in-progress
 period: "2026"
 date: 2026-06-30
