@@ -37,7 +37,7 @@ sections:
       - title: "Open Home Foundation Organigram"
         description: "Displays an overview of our organizational structure."
         link: "/assets/documents/organigram-13-mar-2026.pdf"
-      - title: "2025 Donation Tiers"
+      - title: "Donation Tiers"
         description: "Provide organizations a transparent way to invest in our mission of privacy, choice, and sustainability for every smart home."
         link: "/assets/documents/donation-tiers-2025-15-dec-2025.pdf"
       - title: "Works with Home Assistant Certification Agreement"
