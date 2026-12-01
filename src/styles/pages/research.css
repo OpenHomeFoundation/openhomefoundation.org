@@ -1271,7 +1271,7 @@ a.project-card:focus-visible {
 }
 
 .project-hero-image {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1200 / 630;
   border-radius: 16px;
   background: var(--white-color);
   overflow: hidden;

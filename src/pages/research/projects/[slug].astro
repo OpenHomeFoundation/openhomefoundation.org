@@ -1,7 +1,6 @@
 ---
 import { render } from "astro:content";
 import Base from "../../../layouts/Base.astro";
-import Icon from "../../../components/Icon.astro";
 import Badge from "../../../components/research/Badge.astro";
 import CitationCard from "../../../components/research/CitationCard.astro";
 import Figure from "../../../components/research/Figure.astro";
@@ -39,7 +38,7 @@ interface Props {
 }
 
 const { project } = Astro.props;
-const { title, summary, standfirst, status, period, team, facts, image, citation, method, statsLink } = project.data;
+const { title, summary, standfirst, status, period, team, facts, ogImage, citation, method, statsLink } = project.data;
 const { Content } = await render(project);
 
 const outputs = await getProjectOutputs(project.id);
@@ -111,19 +110,15 @@ const jsonLd = [
               }
             </div>
           </div>
-          <div class="col-s-12 col-l-5">
-            <div class="project-hero-image">
-              {
-                image ? (
-                  <img src={image} alt="" />
-                ) : (
-                  <span class="project-card-placeholder" aria-hidden="true">
-                    <Icon name="foundation" />
-                  </span>
-                )
-              }
-            </div>
-          </div>
+          {
+            ogImage && (
+              <div class="col-s-12 col-l-5">
+                <div class="project-hero-image">
+                  <img src={ogImage} alt="" width="1200" height="630" />
+                </div>
+              </div>
+            )
+          }
         </div>
         <dl class="project-facts">
           {
