@@ -603,7 +603,7 @@ a.project-card:focus-visible {
 }
 
 .project-card-image {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 1200 / 630;
   border-radius: 12px;
   background: var(--secondary-background-color);
   overflow: hidden;
@@ -612,6 +612,10 @@ a.project-card:focus-visible {
 
 .project-card-latest .project-card-image {
   background: var(--white-color);
+}
+
+.project-card-image > * {
+  grid-area: 1 / 1;
 }
 
 .project-card-image img {
