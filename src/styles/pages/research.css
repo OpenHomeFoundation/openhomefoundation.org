@@ -194,6 +194,11 @@
   background: rgba(237, 236, 237, 0.9);
   backdrop-filter: blur(10px);
   border-top: 1px solid rgba(9, 41, 59, 0.08);
+  transition: background-color 0.2s;
+}
+
+.research-subnav.on-grey ul {
+  background: rgba(255, 255, 255, 0.9);
 }
 
 .research-subnav strong {
@@ -224,6 +229,10 @@
   font-weight: 600;
 }
 
+.research-subnav.on-grey a[aria-current] {
+  background: var(--light-grey-color);
+}
+
 .research-subnav .research-subnav-toggle {
   display: none;
 }
@@ -252,6 +261,11 @@
     background: rgba(237, 236, 237, 0.95);
     backdrop-filter: blur(10px);
     box-shadow: 0 4px 8px rgba(9, 41, 59, 0.08);
+    transition: background-color 0.2s;
+  }
+
+  .research-subnav.is-collapsible.on-grey .container {
+    background: rgba(255, 255, 255, 0.95);
   }
 
   .research-subnav.is-collapsible .research-subnav-toggle {

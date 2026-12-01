@@ -18,6 +18,9 @@ if (navbarBar) {
   new ResizeObserver(setNavbarHeight).observe(navbarBar);
 }
 
+const subnavBar = subnav?.querySelector("ul");
+const greySections = [...document.querySelectorAll(".bg-secondary")];
+
 const subToggle = subnav?.querySelector(".research-subnav-toggle");
 const subCurrent = subnav?.querySelector("[data-subnav-current]");
 
@@ -50,6 +53,18 @@ const update = () => {
       current = t;
       currentTop = top;
     }
+  }
+
+  if (subnavBar) {
+    const { top, bottom } = subnavBar.getBoundingClientRect();
+    const middle = (top + bottom) / 2;
+    subnav.classList.toggle(
+      "on-grey",
+      greySections.some((el) => {
+        const rect = el.getBoundingClientRect();
+        return rect.top <= middle && rect.bottom >= middle;
+      }),
+    );
   }
 
   links.forEach((a) => {
