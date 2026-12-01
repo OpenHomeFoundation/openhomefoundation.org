@@ -928,16 +928,6 @@ a.project-card:focus-visible {
   min-width: 0;
 }
 
-.list-disclaimer {
-  max-width: 720px;
-  margin-top: 16px;
-  padding-left: 16px;
-  border-left: 3px solid var(--light-blue-color);
-  font-size: 15px;
-  line-height: 1.5;
-  color: var(--secondary-text-color);
-}
-
 .research-section .list-header-action {
   display: inline-flex;
   flex: none;
