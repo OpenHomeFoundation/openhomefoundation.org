@@ -660,12 +660,6 @@ a.project-card:focus-visible {
   font-weight: 600;
 }
 
-.project-card-relation-label {
-  font-size: 13px;
-  color: var(--secondary-text-color);
-  margin-bottom: 4px;
-}
-
 .project-card-related .project-card-title {
   font-size: 20px;
 }

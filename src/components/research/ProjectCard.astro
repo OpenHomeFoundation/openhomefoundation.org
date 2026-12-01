@@ -6,10 +6,9 @@ import { STATUS_LABELS, projectOgImage, projectUrl, type Project } from "../../l
 interface Props {
   project: Project;
   variant: "latest" | "grid" | "related";
-  relation?: string;
 }
 
-const { project, variant, relation } = Astro.props;
+const { project, variant } = Astro.props;
 const { title, summary, status } = project.data;
 const statusTone = status === "completed" || status === "published" ? "positive" : "default";
 ---
@@ -27,9 +26,7 @@ const statusTone = status === "completed" || status === "published" ? "positive"
   }
   <div class="project-card-content">
     {
-      variant === "related" ? (
-        <p class="project-card-relation-label">{relation}</p>
-      ) : (
+      variant !== "related" && (
         <div class="project-card-badges">
           {variant === "latest" && <Badge tone="dark">Latest project</Badge>}
           <Badge tone={statusTone}>{STATUS_LABELS[status]}</Badge>

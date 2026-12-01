@@ -9,7 +9,6 @@ export type ByOthersEntry = CollectionEntry<"researchByOthers">;
 export type OutputType = Output["data"]["type"];
 export type Field = ByOthersEntry["data"]["fields"][number];
 export type OhfProject = ByOthersEntry["data"]["uses"][number];
-type Relation = Project["data"]["related"][number]["relation"];
 export type Link = { label: string; url: string; broken?: boolean };
 
 export const FIELD_LABELS: Record<Field, string> = {
@@ -34,12 +33,6 @@ export const STATUS_LABELS: Record<Project["data"]["status"], string> = {
   completed: "Completed",
   published: "Published",
   collaboration: "Collaboration",
-};
-
-export const RELATION_LABELS: Record<Relation, [stored: string, reverse: string]> = {
-  "builds-on": ["Builds on", "Built on by"],
-  "informed-by": ["Informed by", "Helped inform"],
-  related: ["Related", "Related"],
 };
 
 export const TYPE_LABELS: Record<OutputType, [singular: string, plural: string]> = {
@@ -313,32 +306,18 @@ export async function findingLink(finding: Finding): Promise<Link | undefined> {
   return (await getProjects()).some((p) => p.id === match[1]) ? link : undefined;
 }
 
-export interface RelatedProject {
-  project: Project;
-  label: string;
-}
-
-export async function getRelated(slug: string): Promise<RelatedProject[]> {
+export async function getRelated(slug: string): Promise<Project[]> {
   const projects = await getProjects();
   const byId = new Map(projects.map((p) => [p.id, p]));
-  const related = new Map<string, RelatedProject>();
+  const related = new Map<string, Project>();
 
-  for (const { project, relation } of byId.get(slug)?.data.related ?? []) {
+  for (const { project } of byId.get(slug)?.data.related ?? []) {
     const target = byId.get(project.id);
-    if (target)
-      related.set(target.id, {
-        project: target,
-        label: RELATION_LABELS[relation][0],
-      });
+    if (target) related.set(target.id, target);
   }
   for (const source of projects) {
     if (source.id === slug || related.has(source.id)) continue;
-    const link = source.data.related.find((r) => r.project.id === slug);
-    if (link)
-      related.set(source.id, {
-        project: source,
-        label: RELATION_LABELS[link.relation][1],
-      });
+    if (source.data.related.some((r) => r.project.id === slug)) related.set(source.id, source);
   }
   return [...related.values()];
 }
