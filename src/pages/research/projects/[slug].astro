@@ -21,6 +21,7 @@ import {
   getProjects,
   getRelated,
   outputActions,
+  projectOgImage,
   projectUrl,
   type Project,
 } from "../../../lib/research";
@@ -73,7 +74,14 @@ const jsonLd = [
 ];
 ---
 
-<Base title={`${title} – Research`} description={summary} ogImage={image} jsonLd={jsonLd}>
+<Base
+  title={`${title} – Research`}
+  ogTitle={title}
+  description={summary}
+  ogImage={projectOgImage(project)}
+  category="Research"
+  jsonLd={jsonLd}
+>
   <div class="bg-secondary">
     <section class="project-hero">
       <div class="container">

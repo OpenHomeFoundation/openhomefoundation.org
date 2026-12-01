@@ -72,6 +72,7 @@ const researchProjects = defineCollection({
     date: z.coerce.date(),
     team: z.array(z.string()).default([]),
     image: z.string().optional(),
+    ogImage: z.string().optional(),
     facts: z.array(fact).max(3).default([]),
     primaryDataset: reference("researchOutputs").optional(),
     statsLink: link.optional(),
