@@ -16,6 +16,7 @@ interface Props {
   /** Crossposts: canonicalises to the source article. */
   externalUrl?: string;
   ogImage?: string;
+  ogTitle?: string;
   ogType?: "website" | "article";
   authorDisplay?: string | null;
   category?: string;
@@ -32,6 +33,7 @@ const {
   bare,
   externalUrl,
   ogImage,
+  ogTitle,
   ogType = "website",
   authorDisplay,
   category,
@@ -40,6 +42,7 @@ const {
 } = Astro.props;
 
 const fullTitle = title ? `${title} – ${SITE_NAME}` : SITE_NAME;
+const fullOgTitle = ogTitle ? `${ogTitle} – ${SITE_NAME}` : fullTitle;
 const pageUrl = externalUrl || `${SITE_URL}${Astro.url.pathname}`;
 const fullDescription = description || DEFAULT_DESCRIPTION;
 
@@ -60,14 +63,14 @@ const ogImageUrl = og.includes("://") ? og : `${SITE_URL}${og}`;
     {/* Send the full crosspost URL (path included) as the referrer to the source, not just the origin. */}
     {externalUrl && <meta name="referrer" content="no-referrer-when-downgrade" />}
     <meta name="theme-color" content={THEME_COLOR} />
-    <meta property="og:title" content={fullTitle} />
+    <meta property="og:title" content={fullOgTitle} />
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:url" content={pageUrl} />
     <meta property="og:type" content={ogType} />
     <meta property="og:description" content={fullDescription} />
     <meta property="og:image" content={ogImageUrl} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={fullTitle} />
+    <meta name="twitter:title" content={fullOgTitle} />
     <meta name="twitter:description" content={fullDescription} />
     <meta name="twitter:image" content={ogImageUrl} />
     <link rel="me" href={MASTODON_PROFILE_URL} />
