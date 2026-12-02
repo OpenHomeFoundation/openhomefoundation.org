@@ -2,7 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Icon from "../../components/Icon.astro";
 import ResearchHero from "../../components/research/ResearchHero.astro";
-import ResearchSubnav from "../../components/research/ResearchSubnav.astro";
+import ResearchNav from "../../components/research/ResearchNav.astro";
 import ResearchLink from "../../components/research/ResearchLink.astro";
 import PublicationRow from "../../components/research/PublicationRow.astro";
 import {
@@ -82,8 +82,8 @@ const subnav = [
   title="Research by others"
   description="Studies, theses, and datasets from researchers around the world that use Home Assistant and other Open Home Foundation projects."
 >
+  <ResearchNav view="others" links={subnav} />
   <ResearchHero view="others" />
-  <ResearchSubnav label="Research by others" links={subnav} />
 
   <section id="why" class="research-section">
     <div class="container">

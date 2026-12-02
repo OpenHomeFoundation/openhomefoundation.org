@@ -1,5 +1,5 @@
 const header = document.querySelector(".navbar-container");
-const subnav = document.querySelector(".research-subnav");
+const subnav = document.querySelector(".research-nav");
 const toc = document.querySelector("[data-toc]");
 const bar = document.querySelector("[data-toc-bar]");
 
@@ -18,10 +18,10 @@ if (navbarBar) {
   new ResizeObserver(setNavbarHeight).observe(navbarBar);
 }
 
-const subnavBar = subnav?.querySelector("ul");
+const subnavBar = subnav?.querySelector(".research-nav-row");
 const greySections = [...document.querySelectorAll(".bg-secondary")];
 
-const subToggle = subnav?.querySelector(".research-subnav-toggle");
+const subToggle = subnav?.querySelector(".research-nav-toggle");
 const subCurrent = subnav?.querySelector("[data-subnav-current]");
 
 const setSubnavOpen = (open) => {
@@ -69,12 +69,12 @@ const update = () => {
 
   links.forEach((a) => {
     const active = current && a.getAttribute("href") === current.href;
-    if (active && subnav?.contains(a) && subCurrent) subCurrent.textContent = a.textContent;
     if (active && !a.hasAttribute("aria-current") && subnav?.contains(a)) {
       const list = a.closest("ul");
       list.scrollTo({ left: a.offsetLeft - list.clientWidth / 2 + a.offsetWidth / 2, behavior: "smooth" });
     }
-    if (active) a.setAttribute("aria-current", "true");
+    if (active && subCurrent && subnav.contains(a)) subCurrent.textContent = a.textContent;
+    if (active) a.setAttribute("aria-current", "location");
     else a.removeAttribute("aria-current");
   });
 
@@ -92,8 +92,11 @@ const update = () => {
 if (subToggle) {
   subnav.classList.add("is-collapsible");
   subToggle.addEventListener("click", () => setSubnavOpen(subToggle.getAttribute("aria-expanded") !== "true"));
-  subnav.querySelector("ul").addEventListener("click", (e) => {
+  subnav.querySelector(".research-nav-group ul").addEventListener("click", (e) => {
     if (e.target.closest("a")) setSubnavOpen(false);
+  });
+  document.addEventListener("click", (e) => {
+    if (!subnav.contains(e.target)) setSubnavOpen(false);
   });
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && subToggle.getAttribute("aria-expanded") === "true") {

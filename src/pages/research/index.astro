@@ -2,7 +2,7 @@
 import Base from "../../layouts/Base.astro";
 import Icon from "../../components/Icon.astro";
 import ResearchHero from "../../components/research/ResearchHero.astro";
-import ResearchSubnav from "../../components/research/ResearchSubnav.astro";
+import ResearchNav from "../../components/research/ResearchNav.astro";
 import ResearchLink from "../../components/research/ResearchLink.astro";
 import ResearchContact from "../../components/research/ResearchContact.astro";
 import ProjectCard from "../../components/research/ProjectCard.astro";
@@ -62,8 +62,8 @@ const subnav = [
   title="Research"
   description="The Open Home Foundation studies how people live with smart home technology and publishes its findings, data, and tools openly. See our approach, projects, and publications."
 >
+  <ResearchNav view="ours" links={subnav} />
   <ResearchHero view="ours" />
-  <ResearchSubnav label="Our research" links={subnav} />
 
   <div class="research-band">
     <section id="approach" class="research-section">
