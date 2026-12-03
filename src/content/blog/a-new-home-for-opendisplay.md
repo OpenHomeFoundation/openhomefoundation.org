@@ -8,9 +8,9 @@ author: [paulus-schoutsen]
 category: "Announcements"
 ---
 
-Everything we do at the Open Home Foundation is made possible by people choosing to give their time, code, and resources freely to make smart homes better for everyone. We look after more than 250 projects and standards for the community, many entrusted to us by the people who built them — and as of today, there’s one more.
+Everything we do at the Open&nbsp;Home&nbsp;Foundation is made possible by people choosing to give their time, code, and resources freely to make smart homes better for everyone. We look after more than 250 projects and standards for the community, many entrusted to us by the people who built them — and as of today, there’s one more.
 
-We’re thrilled to announce that Jonas Niesner and Gabriel Lackermeier, the creators of OpenDisplay, have donated their open standard for wireless e-paper displays to the Open Home Foundation&nbsp;🎉
+We’re thrilled to announce that Jonas Niesner and Gabriel Lackermeier, the creators of OpenDisplay, have donated their open standard for wireless e-paper displays to the Open&nbsp;Home&nbsp;Foundation&nbsp;🎉
 
 <!--more-->
 
@@ -30,13 +30,13 @@ If you’re short on time to watch the video, read on for why I’m so stoked ab
 
 Most e-paper projects today are based on a proprietary protocol – the language a display and an app use to communicate. Each one works in a closed system: the protocol is under lock and key, and you have no choice but to use a different app or cloud for every single e-paper screen – making integrating them into your smart home a headache.
 
-By contrast, OpenDisplay is an open standard that lets any e-paper display and smart home system talk to each other. It’s a *shared* language that unlocks a whole ecosystem, published for anyone to use. Before OpenDisplay, using five displays from different brands might have meant setting up five separate integrations. Now, Home Assistant (or whatever platform or app you use) implements the standard once, and from then on it can connect to a heap of different displays.
+By contrast, OpenDisplay is an open standard that lets any e-paper display and smart home system talk to each other. It’s a *shared* language that unlocks a whole ecosystem, published for anyone to use. Before OpenDisplay, using five displays from different brands might have meant setting up five separate integrations. Now, Home&nbsp;Assistant (or whatever platform or app you use) implements the standard once, and from then on it can connect to a heap of different displays.
 
 The same goes the other way: when manufacturers build e-paper displays with OpenDisplay already implemented, the display can work with all sorts of different apps. Wouldn’t it be cool if your new e-ink screen worked out of the box, showing your smart home data one minute and photos from the family album the next, without being specifically made for those purposes? That’s what a shared standard enables: the more apps and displays that speak it, the more useful each becomes.
 
 ## Join the e-paper party
 
-For Home Assistant users, a wireless e-paper display running OpenDisplay means you can put a screen anywhere in the home – with no need for cables or nearby sockets – and control it over Bluetooth [using the proxies you probably already have](/blog/proxy-all-the-things-no-device-left-behind/). And if you’re unfamiliar with e-paper and wondering why you’d want it in the first place, welcome to your next rabbit hole…
+For Home&nbsp;Assistant users, a wireless e-paper display running OpenDisplay means you can put a screen anywhere in the home – with no need for cables or nearby sockets – and control it over Bluetooth [using the proxies you probably already have](/blog/proxy-all-the-things-no-device-left-behind/). And if you’re unfamiliar with e-paper and wondering why you’d want it in the first place, welcome to your next rabbit hole…
 
 We’re (huuuuge) fans of e-paper: it’s readable in any light, only uses power when the image changes, and can run for years on one charge. Not to mention all the cool things you can do with it when paired with OpenDisplay, like making picture frames with auto-updating artwork, setting up a medicine reminder with a button to mark each pill as taken, or putting up a mini-weather display in your wardrobe so you know when to grab a coat.
 
