@@ -24,7 +24,8 @@ We also got a sneak peek at what’s coming next for the open standard, now that
 
 To dive into all the details, check out the full conversation below:
 
-<div style="margin: 2rem 0; padding: 3rem 1.5rem; border: 4px dashed #d32f2f; border-radius: 12px; background: #fff3f3; color: #d32f2f; text-align: center; font-size: 2rem; font-weight: 700; line-height: 1.3;">⚠️ TODO: Embed YouTube video here ⚠️</div>
+<lite-youtube videoid="wlXM4D4gDmc"></lite-youtube>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@justinribeiro/lite-youtube@1.5.0/lite-youtube.js"></script>
 
 If you’re short on time to watch the video, read on for why I’m so stoked about this donation and what it means for our community.
 
