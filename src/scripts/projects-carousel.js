@@ -9,6 +9,7 @@ new Swiper(".collab-container", {
   },
   spaceBetween: 24,
   slidesPerView: 1.1,
+  centerInsufficientSlides: true,
   enabled: true,
   breakpoints: {
     768: {
