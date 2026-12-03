@@ -1,0 +1,47 @@
+---
+import Icon from "../Icon.astro";
+import Badge from "./Badge.astro";
+import { STATUS_LABELS, projectOgImage, projectUrl, type Project } from "../../lib/research";
+
+interface Props {
+  project: Project;
+  variant: "latest" | "grid" | "related";
+}
+
+const { project, variant } = Astro.props;
+const { title, summary, status } = project.data;
+const statusTone = status === "completed" || status === "published" ? "positive" : "default";
+---
+
+<a href={projectUrl(project.id)} class:list={["project-card", `project-card-${variant}`]}>
+  {
+    variant !== "related" && (
+      <div class="project-card-image">
+        <span class="project-card-placeholder" aria-hidden="true">
+          <Icon name="foundation" />
+        </span>
+        <img src={projectOgImage(project)} alt="" width="1200" height="630" loading="lazy" decoding="async" />
+      </div>
+    )
+  }
+  <div class="project-card-content">
+    {
+      variant !== "related" && (
+        <div class="project-card-badges">
+          {variant === "latest" && <Badge tone="dark">Latest project</Badge>}
+          <Badge tone={statusTone}>{STATUS_LABELS[status]}</Badge>
+        </div>
+      )
+    }
+    <h3 class="project-card-title">{title}</h3>
+    <p class="project-card-summary">{summary}</p>
+    {
+      variant === "latest" && (
+        <span class="project-card-cta">
+          Explore the project
+          <Icon name="arrow-forward-small" />
+        </span>
+      )
+    }
+  </div>
+</a>

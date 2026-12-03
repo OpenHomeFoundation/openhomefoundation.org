@@ -1,0 +1,40 @@
+---
+import Icon from "../Icon.astro";
+import { RESEARCH_EMAIL } from "../../lib/research-links";
+
+interface Props {
+  view: "ours" | "others";
+}
+
+const { view } = Astro.props;
+
+const views = {
+  ours: {
+    heading: "Understanding how people live in smart homes",
+    lede: "We study how people live with smart home technology and publish everything we learn – findings, data, and tools – for anyone to use. And because our projects are open source, researchers around the world can build their own studies on them too.",
+  },
+  others: {
+    heading: "How researchers use our open source projects",
+    lede: "Because our projects are open source, researchers around the world use them to run their own studies, from energy and privacy to design and accessibility. Here’s the published work we know of, and how to add yours.",
+  },
+};
+
+const current = views[view];
+---
+
+<div class="bg-gradient-agreement-header">
+  <section class="research-hero">
+    <div class="container">
+      <div class="poly"><Icon name="poly/poly-thin" /></div>
+      <h1 class="mb-24">{current.heading}</h1>
+      <p class="research-lede mb-24">{current.lede}</p>
+      <p class="research-hero-contact">
+        Questions or ideas? Email <a
+          href={`mailto:${RESEARCH_EMAIL}`}
+          class="copy-email"
+          aria-label="Contact the research team - click to copy email address">{RESEARCH_EMAIL}</a
+        >
+      </p>
+    </div>
+  </section>
+</div>

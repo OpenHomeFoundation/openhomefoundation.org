@@ -1,0 +1,49 @@
+---
+interface Props {
+  view: "ours" | "others";
+  links: { href: string; label: string }[];
+}
+
+const { view, links } = Astro.props;
+
+const views = {
+  ours: { href: "/research/", title: "Our research" },
+  others: { href: "/research/by-others/", title: "Research by others" },
+};
+
+const current = views[view];
+const other = views[view === "ours" ? "others" : "ours"];
+---
+
+<nav class="research-nav" aria-label="Research">
+  <div class="container">
+    <div class="research-nav-row">
+      <div class="research-nav-group">
+        <a href={current.href} class="research-nav-page" aria-current="page">
+          {current.title}
+        </a>
+        <button
+          type="button"
+          class="research-nav-toggle"
+          aria-expanded="false"
+          aria-controls="research-nav-list"
+        >
+          <span class="visually-hidden">On this page: </span>
+          <span class="research-nav-current" data-subnav-current>{links[0]?.label}</span>
+        </button>
+        <ul id="research-nav-list">
+          {
+            links.map((link) => (
+              <li>
+                <a href={link.href}>{link.label}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <a href={other.href} class="research-nav-other">
+        {other.title}
+      </a>
+    </div>
+  </div>
+</nav>
