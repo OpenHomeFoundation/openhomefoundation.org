@@ -30,7 +30,7 @@ If you’re short on time to watch the video, read on for why I’m so stoked ab
 
 Most e-paper projects today are based on a proprietary protocol – the language a display and an app use to communicate. Each one works in a closed system: the protocol is under lock and key, and you have no choice but to use a different app or cloud for every single e-paper screen – making integrating them into your smart home a headache.
 
-By contrast, OpenDisplay is an open standard that lets any e-paper display and smart home system talk to each other. It’s a *shared* language that unlocks a whole ecosystem, published for anyone to use without permission, fees, or a partner program to join. Before OpenDisplay, using five displays from different brands might have meant setting up five separate integrations. Now, Home Assistant (or whatever platform or app you use) implements the standard once, and from then on it can connect to a heap of different displays.
+By contrast, OpenDisplay is an open standard that lets any e-paper display and smart home system talk to each other. It’s a *shared* language that unlocks a whole ecosystem, published for anyone to use. Before OpenDisplay, using five displays from different brands might have meant setting up five separate integrations. Now, Home Assistant (or whatever platform or app you use) implements the standard once, and from then on it can connect to a heap of different displays.
 
 The same goes the other way: when manufacturers build e-paper displays with OpenDisplay already implemented, the display can work with all sorts of different apps. Wouldn’t it be cool if your new e-ink screen worked out of the box, showing your smart home data one minute and photos from the family album the next, without being specifically made for those purposes? That’s what a shared standard enables: the more apps and displays that speak it, the more useful each becomes.
 
@@ -50,7 +50,7 @@ In other words, they went out of their way to make it easier for people to benef
 
 Which is why we were thrilled to join forces with [OpenDisplay as a collaboration partner](/blog/welcoming-opendisplay-as-our-newest-collaboration-partner/) back in May, and why we’re now honored to become stewards for the project that Jonas and Gabriel put so much passion, time, and effort into building.
 
-And the best part is, Jonas and Gabriel aren’t going anywhere. They’ll continue to lead OpenDisplay as volunteer staff alongside our core development team, guiding where the standard goes next.
+And the best part is, Jonas and Gabriel aren’t going anywhere. They’ll continue to lead OpenDisplay as volunteer staff to guide where the standard goes next.
 
 ## A home for the long haul
 
