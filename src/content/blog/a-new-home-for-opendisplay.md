@@ -1,6 +1,7 @@
 ---
 title: "A new home for OpenDisplay"
 description: "We’re delighted OpenDisplay’s creators, Jonas and Gabriel, have donated their open e-paper standard to the Open Home Foundation. Find out why and what’s next."
+card_image: /assets/images/blog/a-new-home-for-opendisplay/card.webp
 hide_header_image: true
 comments: true
 date: 2026-12-03
