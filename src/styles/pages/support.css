@@ -169,6 +169,7 @@
    reads as the top of that panel. */
 #support-our-work {
   padding-top: 100px;
+  padding-bottom: 0;
   background: var(--primary-background-color);
 }
 
@@ -203,7 +204,7 @@
 }
 
 #support-our-work:not([hidden]) ~ [role="tabpanel"] .support-panel {
-  padding-top: 32px;
+  padding-top: 48px;
 }
 
 /* Organizations panel: dark band. Cards get an opaque content background,
