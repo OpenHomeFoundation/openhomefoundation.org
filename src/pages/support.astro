@@ -97,7 +97,7 @@ import Icon from "../components/Icon.astro";
             type="button"
             role="tab"
             id="tab-individuals"
-            aria-controls="panel-individuals"
+            aria-controls="panel-individuals faq-individuals"
             aria-selected="true"
           >
             For individuals
@@ -106,7 +106,7 @@ import Icon from "../components/Icon.astro";
             type="button"
             role="tab"
             id="tab-organizations"
-            aria-controls="panel-organizations"
+            aria-controls="panel-organizations faq-organizations"
             aria-selected="false"
             tabindex="-1"
           >
@@ -166,7 +166,7 @@ import Icon from "../components/Icon.astro";
             <div class="card-content">
               <p>
                 Browse ethically made apparel and accessories, and grab
-                something you love. Every purchase contributes to our mission.
+                something you love.
               </p>
               <a
                 href="https://store.openhomefoundation.org/"
@@ -246,9 +246,8 @@ import Icon from "../components/Icon.astro";
                     organizations that believe in our mission to fight for the
                     principles of privacy, choice, and sustainability for smart
                     homes. So if you're a large organization interested in making
-                    a significant donation to the <strong
-                      >Open Home Foundation</strong
-                    >, or one of our projects, take a look at our <a
+                    a significant donation to the Open Home Foundation
+                    , or one of our projects, take a look at our <a
                       href="/assets/documents/open-home-foundation-donation-tiers-2026-2027-30-nov-2026.pdf"
                       target="_blank"
                       rel="noopener noreferrer"><strong>donation tiers</strong></a
@@ -307,6 +306,85 @@ import Icon from "../components/Icon.astro";
             </div>
           </div>
         </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="bg-dark-blue" id="faq-individuals">
+    <section class="faq">
+      <div class="container">
+        <h2 class="mb-64">Questions</h2>
+        <div class="grid mb-48">
+          <div class="question col-s-12 col-m-5">
+            <p>Does a partner profit when I buy something from it?</p>
+          </div>
+          <div class="answer col-s-12 col-m-7">
+            <p>
+              Yes. It is one of the compromises involved in the structure we’ve
+              chosen. If you’d rather not support a for-profit partner,
+              contribute directly to one of our projects, or to a project that
+              matches our smart home ideals.
+            </p>
+            <p>
+              <strong>TODO:</strong> how much of a typical purchase reaches the foundation.
+            </p>
+            <p>
+              <a href="/structure/#faq">Read the full answer on our structure page</a>.
+            </p>
+          </div>
+        </div>
+        <div class="grid mb-48">
+          <div class="question col-s-12 col-m-5">
+            <p>Can I donate as an individual?</p>
+          </div>
+          <div class="answer col-s-12 col-m-7">
+            <p>
+              Not at the moment. The foundation isn’t set up to receive
+              donations from individuals. Shopping with our partners and
+              contributing to a project are the best ways to support our work.
+            </p>
+          </div>
+        </div>
+        <div class="grid mb-48">
+          <div class="question col-s-12 col-m-5">
+            <p>Is the Open Home Foundation a non-profit?</p>
+          </div>
+          <div class="answer col-s-12 col-m-7">
+            <p>
+              Yes. It is a tax-exempt, non-profit <i>Stiftung</i> (“foundation”)
+              based in Switzerland. <a href="/structure/">Read how we are organized</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="bg-dark-blue" id="faq-organizations">
+    <section class="faq">
+      <div class="container">
+        <h2 class="mb-64">Questions</h2>
+        <div class="grid mb-48">
+          <div class="question col-s-12 col-m-5">
+            <p>Is the Open Home Foundation a non-profit?</p>
+          </div>
+          <div class="answer col-s-12 col-m-7">
+            <p>
+              Yes. It is a tax-exempt, non-profit <i>Stiftung</i> (“foundation”)
+              based in Switzerland. <a href="/structure/">Read how we are organized</a>.
+            </p>
+          </div>
+        </div>
+        <div class="grid mb-48">
+          <div class="question col-s-12 col-m-5">
+            <p>Is my organization’s donation tax-deductible?</p>
+          </div>
+          <div class="answer col-s-12 col-m-7">
+            <p>
+              <strong>TODO:</strong> answer for Swiss, EU, and US donors.
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -395,56 +473,6 @@ import Icon from "../components/Icon.astro";
     </section>
   </div>
 
-  <div class="bg-dark-blue">
-    <section id="faq">
-      <div class="container">
-        <h2 class="mb-64">Questions</h2>
-        <div class="grid mb-48">
-          <div class="question col-s-12 col-m-5">
-            <p>Does a partner profit when I buy something from it?</p>
-          </div>
-          <div class="answer col-s-12 col-m-7">
-            <p>
-              Yes. It is one of the compromises involved in the structure we’ve
-              chosen. If you’d rather not support a for-profit partner,
-              contribute directly to one of our projects, or to a project that
-              matches our smart home ideals.
-            </p>
-            <p>
-              <strong>TODO:</strong> how much of a typical purchase reaches the foundation.
-            </p>
-            <p>
-              <a href="/structure/#faq"
-                >Read the full answer on our structure page</a
-              >.
-            </p>
-          </div>
-        </div>
-        <div class="grid mb-48">
-          <div class="question col-s-12 col-m-5">
-            <p>Is the Open Home Foundation a non-profit?</p>
-          </div>
-          <div class="answer col-s-12 col-m-7">
-            <p>
-              Yes. It is a tax-exempt, non-profit <i>Stiftung</i> (“foundation”) based
-              in Switzerland. <a href="/structure/">Read how we are organized</a
-              >.
-            </p>
-          </div>
-        </div>
-        <div class="grid mb-48">
-          <div class="question col-s-12 col-m-5">
-            <p>Is my organization’s donation tax-deductible?</p>
-          </div>
-          <div class="answer col-s-12 col-m-7">
-            <p>
-              <strong>TODO:</strong> answer for Swiss, EU, and US donors.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
   <script>
     import "../scripts/support-audience.js";
   </script>

@@ -1,5 +1,5 @@
 /* Support page. Its components come from other pages' CSS (the hero from
-   #how-we-are-funded, the cards from #support-our-work, the FAQ from #faq);
+   #how-we-are-funded, the cards from #support-our-work, the FAQ from #faq via .faq);
    this file adds the section spacing and the card layouts. */
 
 #more-ways-to-help {

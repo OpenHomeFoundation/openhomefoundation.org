@@ -196,32 +196,38 @@
 
 /* FAQ section */
 
-#faq {
+#faq,
+.faq {
   padding-top: 100px;
   padding-bottom: 36px;
 }
 
-#faq h2 {
+#faq h2,
+.faq h2 {
   color: var(--on-dark-color);
 }
 
-#faq .question {
+#faq .question,
+.faq .question {
   color: var(--primary-color);
   font-size: 20px;
   font-weight: 500;
 }
 
-#faq .answer {
+#faq .answer,
+.faq .answer {
   color: var(--grey-color);
   font-size: 16px;
   font-weight: 300;
 }
 
-#faq .answer p {
+#faq .answer p,
+.faq .answer p {
   margin-bottom: 16px;
 }
 
 /* The default link underline is too faint on the dark band. */
-#faq .answer a {
+#faq .answer a,
+.faq .answer a {
   text-decoration-color: currentColor;
 }
