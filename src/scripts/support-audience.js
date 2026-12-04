@@ -1,7 +1,9 @@
 // Individuals / organizations switch on /support/. Without JavaScript both
-// panels stay visible and the switch stays hidden. #organizations or
+// panels stay visible and the switch's band stays hidden. The band takes the
+// selected panel's background through data-audience. #organizations or
 // #individuals in the URL opens that panel.
 const tablist = document.querySelector(".audience-switch");
+const band = tablist?.closest("section");
 
 if (tablist) {
   const tabs = [...tablist.querySelectorAll('[role="tab"]')];
@@ -14,6 +16,7 @@ if (tablist) {
       tab.tabIndex = selected ? 0 : -1;
       panels[i].hidden = !selected;
     });
+    band.dataset.audience = tabs[index].id.replace("tab-", "");
     if (focus) tabs[index].focus();
     if (updateHash) history.replaceState(null, "", `#${tabs[index].id.replace("tab-", "")}`);
   };
@@ -34,5 +37,5 @@ if (tablist) {
 
   const fromHash = tabs.findIndex((tab) => `#${tab.id.replace("tab-", "")}` === location.hash);
   select(fromHash === -1 ? 0 : fromHash);
-  tablist.hidden = false;
+  band.hidden = false;
 }
