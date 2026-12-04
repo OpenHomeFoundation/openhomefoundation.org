@@ -242,8 +242,9 @@
 /* Funding cycle diagram (src/components/FundingCycle.astro) */
 
 .funding-cycle {
+  width: 100%;
   max-width: 640px;
-  margin: 80px auto 0;
+  margin: 64px auto;
 }
 
 .funding-cycle > svg {
