@@ -1,0 +1,66 @@
+---
+import Icon from "./Icon.astro";
+
+// One commercial partner or donor from src/data/supporters.yml, as a
+// .standard-card. Used on /supporters/ and /support/.
+interface Props {
+  supporter: {
+    name: string;
+    url: string;
+    logo: string;
+    logoWidth?: number;
+    description: string;
+    tier?: "gold" | "silver";
+  };
+  kind: "partner" | "donor";
+}
+
+const { supporter, kind } = Astro.props;
+const isDonor = kind === "donor";
+---
+
+<a
+  class="standard-card"
+  target="_blank"
+  rel="noopener noreferrer"
+  href={supporter.url}
+>
+  <Icon name="arrow_outward" />
+  <div class="supporter-logo">
+    {
+      isDonor ? (
+        <img
+          width="90"
+          height="90"
+          src={supporter.logo}
+          alt={supporter.name}
+          loading="lazy"
+        />
+      ) : (
+        <img
+          width={supporter.logoWidth}
+          src={supporter.logo}
+          alt={supporter.name}
+        />
+      )
+    }
+  </div>
+  <h3>{supporter.name}</h3>
+  <p>{supporter.description}</p>
+  <div class="tags">
+    {
+      isDonor ? (
+        <>
+          <span>Donor</span>
+          {supporter.tier && (
+            <span class={supporter.tier}>
+              {supporter.tier[0].toUpperCase() + supporter.tier.slice(1)}
+            </span>
+          )}
+        </>
+      ) : (
+        <span>Commercial Partner</span>
+      )
+    }
+  </div>
+</a>

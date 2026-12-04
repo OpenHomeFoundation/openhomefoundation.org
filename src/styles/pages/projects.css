@@ -21,7 +21,8 @@
   color: var(--light-grey-color);
 }
 
-#projects .project-card {
+#projects .project-card,
+#contribute-projects .project-card {
   padding: 64px 48px;
   text-align: center;
   display: flex;
@@ -34,18 +35,21 @@
   height: 100%;
 }
 
-#projects .project-card p {
+#projects .project-card p,
+#contribute-projects .project-card p {
   font-size: 16px;
   font-weight: 300;
   margin-bottom: 24px;
 }
 
-#projects .project-card img {
+#projects .project-card img,
+#contribute-projects .project-card img {
   height: 36px;
   margin-bottom: 24px;
 }
 
-#projects .project-card .actions {
+#projects .project-card .actions,
+#contribute-projects .project-card .actions {
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -134,7 +138,8 @@
   color: var(--light-grey-color);
 }
 
-#standards .standard-card {
+#standards .standard-card,
+#where-support-goes .standard-card {
   position: relative;
   padding: 32px;
   display: flex;
@@ -151,7 +156,8 @@
   transition: background-color 0.3s;
 }
 
-#standards .standard-card h3 {
+#standards .standard-card h3,
+#where-support-goes .standard-card h3 {
   font-family: Biotif;
   font-size: 32px;
   font-style: normal;
@@ -160,14 +166,16 @@
   margin-bottom: 16px;
 }
 
-#standards .standard-card>svg {
+#standards .standard-card>svg,
+#where-support-goes .standard-card>svg {
   position: absolute;
   right: 32px;
   top: 32px;
   pointer-events: none;
 }
 
-#standards .standard-card p {
+#standards .standard-card p,
+#where-support-goes .standard-card p {
   font-family: Biotif;
   font-size: 16px;
   font-style: normal;
@@ -176,13 +184,15 @@
   margin-bottom: 24px;
 }
 
-#standards .standard-card .tags {
+#standards .standard-card .tags,
+#where-support-goes .standard-card .tags {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
-#standards .standard-card .tags>span {
+#standards .standard-card .tags>span,
+#where-support-goes .standard-card .tags>span {
   display: flex;
   padding: 8px 12px 8px 12px;
   justify-content: center;
@@ -199,7 +209,8 @@
   line-height: normal;
 }
 
-#standards .standard-card .actions {
+#standards .standard-card .actions,
+#where-support-goes .standard-card .actions {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
@@ -208,13 +219,16 @@
   width: 100%;
 }
 
-#standards .standard-card.link {
+#standards .standard-card.link,
+#where-support-goes .standard-card.link {
   background-color: var(--primary-color);
   border-color: var(--primary-color);
 }
 
 #standards .standard-card:hover,
-#standards .standard-card:focus-visible {
+#standards .standard-card:focus-visible,
+#where-support-goes a.standard-card:hover,
+#where-support-goes a.standard-card:focus-visible {
   background-color: rgba(9, 41, 59, 0.5);
   border: 1px solid var(--grey-color);
 }

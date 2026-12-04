@@ -1,11 +1,13 @@
 /* How we are funded section */
 
-#how-we-are-funded {
+#how-we-are-funded,
+#support-intro {
   padding-top: 200px;
   padding-bottom: 80x;
 }
 
-#how-we-are-funded h1 {
+#how-we-are-funded h1,
+#support-intro h1 {
   font-size: 56px;
 }
 
@@ -15,17 +17,20 @@
   }
 }
 
-#how-we-are-funded p {
+#how-we-are-funded p,
+#support-intro p {
   width: 100%;
 }
 
-#how-we-are-funded .read-more {
+#how-we-are-funded .read-more,
+#support-intro .read-more {
   margin-top: 8px;
   font-size: 12px;
   font-weight: 300;
 }
 
-#how-we-are-funded .read-more a {
+#how-we-are-funded .read-more a,
+#support-intro .read-more a {
   text-decoration: underline;
   color: inherit;
 }
@@ -220,4 +225,9 @@
 
 #faq .answer p {
   margin-bottom: 16px;
+}
+
+/* The default link underline is too faint on the dark band. */
+#faq .answer a {
+  text-decoration-color: currentColor;
 }

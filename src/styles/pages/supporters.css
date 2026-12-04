@@ -12,7 +12,8 @@
   font-weight: 600;
 }
 
-#supporters .standard-card {
+#supporters .standard-card,
+#partners-and-donors .standard-card {
   position: relative;
   padding: 32px;
   display: flex;
@@ -29,17 +30,20 @@
   transition: background-color 0.3s;
 }
 
-#supporters .standard-card .tags span.gold {
+#supporters .standard-card .tags span.gold,
+#partners-and-donors .standard-card .tags span.gold {
   background-color: #E4AC03;
   color: #082739;
 }
 
-#supporters .standard-card .tags span.silver {
+#supporters .standard-card .tags span.silver,
+#partners-and-donors .standard-card .tags span.silver {
   background-color: #9CA0AB;
   color: #082739;
 }
 
-#supporters .standard-card .supporter-logo {
+#supporters .standard-card .supporter-logo,
+#partners-and-donors .standard-card .supporter-logo {
   margin-bottom: 30px;
 }
 
@@ -49,7 +53,8 @@
   }
 }
 
-#supporters .standard-card h3 {
+#supporters .standard-card h3,
+#partners-and-donors .standard-card h3 {
   font-family: Biotif;
   font-size: 32px;
   font-style: normal;
@@ -59,7 +64,8 @@
   margin-bottom: 16px;
 }
 
-#supporters .standard-card>svg {
+#supporters .standard-card>svg,
+#partners-and-donors .standard-card>svg {
   position: absolute;
   right: 32px;
   top: 32px;
@@ -67,12 +73,15 @@
 }
 
 #supporters .standard-card>svg #arrow_outward_2,
-#supporters .standard-card>svg rect {
+#supporters .standard-card>svg rect,
+#partners-and-donors .standard-card>svg #arrow_outward_2,
+#partners-and-donors .standard-card>svg rect {
   fill: var(--dark-blue-color);
 }
 
 
-#supporters .standard-card p {
+#supporters .standard-card p,
+#partners-and-donors .standard-card p {
   font-family: Biotif;
   font-size: 16px;
   font-style: normal;
@@ -82,13 +91,15 @@
   color: var(--dark-grey-color);
 }
 
-#supporters .standard-card .tags {
+#supporters .standard-card .tags,
+#partners-and-donors .standard-card .tags {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
 }
 
-#supporters .standard-card .tags>span {
+#supporters .standard-card .tags>span,
+#partners-and-donors .standard-card .tags>span {
   display: flex;
   padding: 8px 12px 8px 12px;
   justify-content: center;
@@ -105,7 +116,8 @@
   line-height: normal;
 }
 
-#supporters .standard-card .actions {
+#supporters .standard-card .actions,
+#partners-and-donors .standard-card .actions {
   display: flex;
   flex-direction: row;
   flex-wrap: wrap;
@@ -114,7 +126,8 @@
   width: 100%;
 }
 
-#supporters .standard-card.link {
+#supporters .standard-card.link,
+#partners-and-donors .standard-card.link {
   background-color: var(--primary-color);
   border-color: var(--primary-color);
 }
@@ -125,13 +138,16 @@
 }
 
 #supporters .standard-card:hover,
-#supporters .standard-card:focus-visible {
+#supporters .standard-card:focus-visible,
+#partners-and-donors .standard-card:hover,
+#partners-and-donors .standard-card:focus-visible {
   background: rgba(237, 236, 237, 0.75);
 }
 
 #supporters p.subtitle,
 #who-we-support p.subtitle,
-#powering-our-mission p.subtitle {
+#powering-our-mission p.subtitle,
+#partners-and-donors p.subtitle {
   color: var(--dark-grey-color);
   font-size: 24px;
   font-weight: 300;

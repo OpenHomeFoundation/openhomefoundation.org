@@ -1,0 +1,74 @@
+# Who funds and supports the Open Home Foundation. Rendered on /supporters/
+# and /support/, so a change here updates both pages.
+
+# Commercial partners, in display order.
+partners:
+  - name: Apollo Automation
+    url: https://apolloautomation.com/
+    logo: /assets/images/supporters/apollo.svg
+    description: >-
+      Apollo Automation provides ongoing funding to the Open Home Foundation
+      through revenue generated from the sale of official ESPHome hardware.
+  - name: Nabu Casa
+    url: https://www.nabucasa.com/
+    logo: /assets/images/supporters/nabucasa.svg
+    logoWidth: 100
+    description: >-
+      Nabu Casa provides ongoing funding to the Open Home Foundation through
+      revenue generated from the sale of official Home Assistant hardware, and
+      Home Assistant Link subscriptions.
+
+# Donors, in display order. tier: gold | silver
+donors:
+  - name: DuckDuckGo
+    url: https://duckduckgo.com/donations
+    logo: /assets/images/supporters/duckduckgo.svg
+    tier: gold
+    description: >-
+      DuckDuckGo is a privacy-focused company with a popular browser, VPN, and
+      other internet services. Its donations are part of an effort to promote
+      privacy and security, digital competition, and a healthier online
+      ecosystem.
+  - name: ELTAKO
+    url: https://www.eltako.com/en/home-assistant/
+    logo: /assets/images/supporters/eltako.svg
+    tier: silver
+    description: >-
+      ELTAKO builds relay switches, sensors, smart building controls, and other
+      electronics. Its donation supports the development of open standards for
+      the smart home industry.
+  - name: Espressif
+    url: https://www.espressif.com/
+    logo: /assets/images/supporters/espressif.svg
+    tier: silver
+    description: >-
+      Espressif designs many of the chips that power ESPHome. Its donation
+      supports software development and the DIY sensor and controller
+      ecosystems.
+
+# Organizations that provide services for free ("Who powers our mission").
+services:
+  - name: Cloudflare
+    url: https://www.cloudflare.com/
+  - name: Ghost
+    url: https://ghost.org/
+  - name: GitHub
+    url: https://github.com/
+  - name: Lokalize
+    url: https://lokalise.com/
+  - name: Netlify
+    url: https://www.netlify.com/
+  - name: Sentry
+    url: https://sentry.io/
+
+# Projects the foundation supports ("Who we support").
+supported:
+  - name: aio-libs
+    url: https://opencollective.com/aio-libs
+  - name: Alpine Linux
+    url: https://opencollective.com/alpinelinux
+  - name: Buildroot
+    url: https://buildroot.org/sponsors.html
+
+# Donation tiers document, linked from /supporters/, /structure/ and /support/.
+donationTiersPdf: /assets/documents/open-home-foundation-donation-tiers-2026-2027-30-nov-2026.pdf
