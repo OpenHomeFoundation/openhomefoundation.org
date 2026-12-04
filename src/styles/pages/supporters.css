@@ -29,12 +29,14 @@
   transition: background-color 0.3s;
 }
 
-#supporters .standard-card .tags span.gold {
+#supporters .standard-card .tags span.gold,
+.tier-badge.gold {
   background-color: #E4AC03;
   color: #082739;
 }
 
-#supporters .standard-card .tags span.silver {
+#supporters .standard-card .tags span.silver,
+.tier-badge.silver {
   background-color: #9CA0AB;
   color: #082739;
 }
@@ -88,7 +90,8 @@
   gap: 8px;
 }
 
-#supporters .standard-card .tags>span {
+#supporters .standard-card .tags>span,
+.tier-badge {
   display: flex;
   padding: 8px 12px 8px 12px;
   justify-content: center;
