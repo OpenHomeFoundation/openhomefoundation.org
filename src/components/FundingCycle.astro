@@ -3,7 +3,9 @@
 // partners fund the foundation, the foundation protects the projects, and the
 // projects license their brands to the partners. The ring text turns
 // clockwise; the avatar in the middle blinks and looks at each bubble.
-// Animations stop for people who prefer reduced motion.
+// Animations stop for people who prefer reduced motion. Logos come from the
+// Brand Assets API (brands.openhomefoundation.org/api): the project
+// logomarks and the OHF main lockup, color, light theme.
 
 const cx = 500;
 const cy = 500;
@@ -110,7 +112,7 @@ const bubble = 150;
     <g class="bubble">
       <circle cx={ohfX} cy={ohfY} r={bubble}></circle>
       <image
-        href="/assets/images/logo/open-home-foundation.svg"
+        href="/assets/images/logo/open-home-foundation-lockup.svg"
         x={ohfX - 115}
         y={ohfY - 26}
         width="230"
@@ -120,45 +122,27 @@ const bubble = 150;
 
     <g class="bubble">
       <circle cx={projX} cy={projY} r={bubble}></circle>
-      <svg
+      <image
+        href="/assets/images/logo/home-assistant-logomark.svg"
         x={projX - 32}
         y={projY - 104}
         width="64"
         height="64"
-        viewBox="0 0 48.7 47.44"
-      >
-        <image
-          href="/assets/images/logo/home-assistant.svg"
-          width="346"
-          height="47.44"
-        />
-      </svg>
-      <svg
+      />
+      <image
+        href="/assets/images/logo/esphome-logomark.svg"
         x={projX - 76}
         y={projY - 30}
         width="64"
         height="64"
-        viewBox="0 0 46.29 46.29"
-      >
-        <image
-          href="/assets/images/logo/esphome.svg"
-          width="230.18"
-          height="46.29"
-        />
-      </svg>
-      <svg
+      />
+      <image
+        href="/assets/images/logo/music-assistant-logomark.svg"
         x={projX + 12}
         y={projY - 30}
         width="64"
         height="64"
-        viewBox="0 0 240 240"
-      >
-        <image
-          href="/assets/images/logo/music-assistant.svg"
-          width="1762"
-          height="240"
-        />
-      </svg>
+      />
       <text class="bubble-label" x={projX} y={projY + 84}>Projects</text>
     </g>
 

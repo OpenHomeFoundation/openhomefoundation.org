@@ -236,7 +236,7 @@
 
 .funding-cycle {
   max-width: 640px;
-  margin: 0 auto 64px;
+  margin: 80px auto 0;
 }
 
 .funding-cycle > svg {
@@ -247,10 +247,6 @@
   font-family: Biotif;
 }
 
-/* Nested SVGs crop the project marks out of the full wordmarks. */
-.funding-cycle svg svg {
-  overflow: hidden;
-}
 
 .funding-cycle .ring {
   fill: none;
