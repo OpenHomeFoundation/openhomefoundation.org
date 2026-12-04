@@ -1,0 +1,191 @@
+---
+// Animated diagram of how the Open Home Foundation is funded: commercial
+// partners fund the foundation, the foundation protects the projects, and the
+// projects license their brands to the partners. The ring text turns
+// clockwise; the avatar in the middle blinks and looks at each bubble.
+// Animations stop for people who prefer reduced motion.
+
+const cx = 500;
+const cy = 500;
+const r = 300; // ring radius; bubbles sit on it
+const circumference = 2 * Math.PI * r;
+
+// Full circle paths starting at the top. Text on the clockwise path has its
+// tops facing out (reads well on the left and right arcs); text on the
+// counterclockwise path has its tops facing in (reads upright at the bottom).
+const clockwise = `M ${cx} ${cy - r} A ${r} ${r} 0 1 1 ${cx} ${cy + r} A ${r} ${r} 0 1 1 ${cx} ${cy - r}`;
+const counterclockwise = `M ${cx} ${cy - r} A ${r} ${r} 0 1 0 ${cx} ${cy + r} A ${r} ${r} 0 1 0 ${cx} ${cy - r}`;
+
+// Point on a circle around the center; 0° is right, angles grow clockwise.
+const at = (deg: number, radius: number) => {
+  const rad = (deg * Math.PI) / 180;
+  return [cx + radius * Math.cos(rad), cy + radius * Math.sin(rad)];
+};
+
+// A pie slice between two angles, used to show each label only on its arc.
+const wedge = (from: number, to: number) => {
+  const [x1, y1] = at(from, 600);
+  const [x2, y2] = at(to, 600);
+  return `M ${cx} ${cy} L ${x1} ${y1} A 600 600 0 0 1 ${x2} ${y2} Z`;
+};
+
+const segments = [
+  // Commercial partners (150°) → foundation (270°)
+  {
+    id: "funding",
+    label: "FUNDING →",
+    path: "cw",
+    from: 150,
+    to: 270,
+    repeat: 11,
+  },
+  // Foundation (270°) → projects (30°)
+  {
+    id: "protecting",
+    label: "PROTECTING →",
+    path: "cw",
+    from: 270,
+    to: 390,
+    repeat: 9,
+  },
+  // Projects (30°) → commercial partners (150°)
+  {
+    id: "licensing",
+    label: "LICENSING ←",
+    path: "ccw",
+    from: 30,
+    to: 150,
+    repeat: 10,
+  },
+];
+
+const [ohfX, ohfY] = at(270, r);
+const [projX, projY] = at(30, r);
+const [partX, partY] = at(150, r);
+const bubble = 150;
+---
+
+<figure class="funding-cycle">
+  <svg
+    viewBox="60 30 880 800"
+    role="img"
+    aria-labelledby="funding-cycle-title funding-cycle-desc"
+  >
+    <title id="funding-cycle-title">
+      How the Open Home Foundation is funded
+    </title>
+    <desc id="funding-cycle-desc">
+      Commercial partners fund the Open Home Foundation. The foundation protects
+      its projects. The projects license their brands to commercial partners.
+      You are at the center of it.
+    </desc>
+    <defs>
+      <path id="funding-cycle-cw" d={clockwise}></path>
+      <path id="funding-cycle-ccw" d={counterclockwise}></path>
+      {
+        segments.map((s) => (
+          <clipPath id={`funding-cycle-${s.id}`}>
+            <path d={wedge(s.from, s.to)} />
+          </clipPath>
+        ))
+      }
+    </defs>
+
+    <circle class="ring" cx={cx} cy={cy} r={r}></circle>
+
+    {
+      segments.map((s) => (
+        <g clip-path={`url(#funding-cycle-${s.id})`}>
+          <g class="ring-text">
+            <text dy="0.35em" textLength={circumference} lengthAdjust="spacing">
+              <textPath href={`#funding-cycle-${s.path}`}>
+                {Array(s.repeat).fill(`${s.label}  `).join("")}
+              </textPath>
+            </text>
+          </g>
+        </g>
+      ))
+    }
+
+    <g class="bubble">
+      <circle cx={ohfX} cy={ohfY} r={bubble}></circle>
+      <image
+        href="/assets/images/logo/open-home-foundation.svg"
+        x={ohfX - 115}
+        y={ohfY - 26}
+        width="230"
+        height="52"
+      />
+    </g>
+
+    <g class="bubble">
+      <circle cx={projX} cy={projY} r={bubble}></circle>
+      <svg
+        x={projX - 32}
+        y={projY - 104}
+        width="64"
+        height="64"
+        viewBox="0 0 48.7 47.44"
+      >
+        <image
+          href="/assets/images/logo/home-assistant.svg"
+          width="346"
+          height="47.44"
+        />
+      </svg>
+      <svg
+        x={projX - 76}
+        y={projY - 30}
+        width="64"
+        height="64"
+        viewBox="0 0 46.29 46.29"
+      >
+        <image
+          href="/assets/images/logo/esphome.svg"
+          width="230.18"
+          height="46.29"
+        />
+      </svg>
+      <svg
+        x={projX + 12}
+        y={projY - 30}
+        width="64"
+        height="64"
+        viewBox="0 0 240 240"
+      >
+        <image
+          href="/assets/images/logo/music-assistant.svg"
+          width="1762"
+          height="240"
+        />
+      </svg>
+      <text class="bubble-label" x={projX} y={projY + 84}>Projects</text>
+    </g>
+
+    <g class="bubble">
+      <circle cx={partX} cy={partY} r={bubble}></circle>
+      <text class="bubble-label bubble-label-large" x={partX} y={partY - 8}>
+        Commercial
+      </text>
+      <text class="bubble-label bubble-label-large" x={partX} y={partY + 44}>
+        Partners
+      </text>
+    </g>
+
+    <g class="you">
+      <circle class="face" cx={cx} cy={cy - 20} r="80"></circle>
+      <g class="features">
+        <g class="eyes">
+          <circle cx={cx - 37} cy={cy - 40} r="11"></circle>
+          <circle cx={cx + 37} cy={cy - 40} r="11"></circle>
+        </g>
+        <path
+          class="mouth"
+          d={`M ${cx - 30} ${cy - 15} h 60 a 30 30 0 0 1 -60 0 Z`}></path>
+      </g>
+      <text class="bubble-label bubble-label-large" x={cx} y={cy + 115}
+        >You!</text
+      >
+    </g>
+  </svg>
+</figure>

@@ -231,3 +231,107 @@
 .faq .answer a {
   text-decoration-color: currentColor;
 }
+
+/* Funding cycle diagram (src/components/FundingCycle.astro) */
+
+.funding-cycle {
+  max-width: 640px;
+  margin: 0 auto 64px;
+}
+
+.funding-cycle > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: Biotif;
+}
+
+/* Nested SVGs crop the project marks out of the full wordmarks. */
+.funding-cycle svg svg {
+  overflow: hidden;
+}
+
+.funding-cycle .ring {
+  fill: none;
+  stroke: var(--dark-blue-color);
+  stroke-width: 48px;
+}
+
+.funding-cycle .ring-text {
+  transform-origin: 500px 500px;
+  animation: funding-cycle-turn 60s linear infinite;
+}
+
+.funding-cycle .ring-text text {
+  fill: var(--on-dark-color);
+  font-size: 22px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+.funding-cycle .bubble circle {
+  fill: var(--light-grey-color);
+}
+
+.funding-cycle .bubble-label {
+  fill: var(--primary-text-color);
+  font-size: 34px;
+  font-weight: 500;
+  text-anchor: middle;
+}
+
+.funding-cycle .bubble-label-large {
+  font-size: 46px;
+  font-weight: 600;
+}
+
+.funding-cycle .face {
+  fill: var(--primary-color);
+}
+
+.funding-cycle .eyes circle,
+.funding-cycle .mouth {
+  fill: var(--light-grey-color);
+}
+
+/* The face looks at the foundation, the projects, and the partners in turn,
+   and blinks now and then. */
+.funding-cycle .features {
+  animation: funding-cycle-look 16s ease-in-out infinite;
+}
+
+.funding-cycle .eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: funding-cycle-blink 5s infinite;
+}
+
+@keyframes funding-cycle-turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes funding-cycle-look {
+  0%, 12% { transform: translate(0, 0); }
+  16%, 28% { transform: translate(0, -16px); }
+  32%, 42% { transform: translate(0, 0); }
+  46%, 58% { transform: translate(14px, 8px); }
+  62%, 72% { transform: translate(0, 0); }
+  76%, 88% { transform: translate(-14px, 8px); }
+  92%, 100% { transform: translate(0, 0); }
+}
+
+@keyframes funding-cycle-blink {
+  0%, 92%, 100% { transform: scaleY(1); }
+  95% { transform: scaleY(0.1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .funding-cycle .ring-text,
+  .funding-cycle .features,
+  .funding-cycle .eyes {
+    animation: none;
+  }
+}
