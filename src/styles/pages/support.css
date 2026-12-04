@@ -79,10 +79,6 @@
   gap: 16px;
 }
 
-#support-panels .donation-tiers li {
-  color: var(--secondary-text-color);
-}
-
 @media (max-width: 767px) {
   #support-panels .card-buttons {
     justify-content: center;
@@ -203,4 +199,52 @@
 
 .faq-light .answer {
   color: var(--secondary-text-color);
+}
+
+/* Donation tiers: one card per tier, amount in large type. */
+#panel-organizations h3,
+#panel-organizations .donate-intro,
+#panel-organizations .donate-note {
+  color: var(--on-dark-color);
+}
+
+#panel-organizations .donate-intro {
+  font-size: 18px;
+}
+
+#panel-organizations h3 {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+#panel-organizations .tier-cards .card-header {
+  padding-bottom: 24px;
+}
+
+#panel-organizations .tier-from {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--secondary-text-color);
+}
+
+#panel-organizations .tier-amount {
+  font-size: 28px;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--primary-text-color);
+}
+
+#panel-organizations .tier-cards .card-content {
+  padding: 24px 32px 32px;
+  border-top: 1px solid rgba(9, 41, 59, 0.1);
+}
+
+#panel-organizations .donate-buttons {
+  justify-content: center;
+}
+
+#panel-organizations .donate-note a {
+  color: var(--on-dark-color);
+  text-decoration-color: currentColor;
 }
