@@ -24,24 +24,27 @@
   height: 20px;
 }
 
-/* Shop card: three options side by side inside one full-width card. */
-#support-our-work .shop-options {
-  width: 100%;
+/* Shop cards: an image on top, and the buttons lined up at the bottom. */
+#support-our-work .shop-cards {
+  align-items: stretch;
 }
 
-#support-our-work .shop-option {
+#support-our-work .shop-cards .card {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 16px;
 }
 
-#support-our-work .shop-option h3 {
-  color: var(--primary-text-color);
-  font-size: 20px;
-  font-weight: 500;
+#support-our-work .shop-cards .card > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
 }
 
-#support-our-work .shop-option .button {
+#support-our-work .shop-cards .card-content {
+  flex: 1;
+}
+
+#support-our-work .shop-cards .card-content .button {
   margin-top: auto;
 }
