@@ -203,7 +203,7 @@
 }
 
 #support-our-work:not([hidden]) ~ [role="tabpanel"] .support-panel {
-  padding-top: 64px;
+  padding-top: 32px;
 }
 
 /* Organizations panel: dark band. Cards get an opaque content background,
