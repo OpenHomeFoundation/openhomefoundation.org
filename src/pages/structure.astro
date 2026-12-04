@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import Icon from "../components/Icon.astro";
+import FundingCycle from "../components/FundingCycle.astro";
 ---
 
 <Base
@@ -15,18 +16,23 @@ import Icon from "../components/Icon.astro";
       <h1 class="text-center mb-64">How we are organized</h1>
       <div class="grid">
         <div
-          class="column col-s-12 col-m-8 col-m-offset-3 col-l-8 col-l-offset-3 text-center"
+          class="column col-s-12 col-m-8 col-m-offset-3 col-l-8 col-l-offset-3"
         >
-          <p class="text-secondary balance">
+          <p class="subtitle balance text-center">
             The Open Home Foundation is a tax-exempt, non-profit <i>Stiftung</i> (“foundation”) based in Switzerland. It is funded by
-            commercial partner fees and donations.<br /><br />
+            commercial partner fees and donations.
+          </p>
+          <FundingCycle />
+          <p class="text-secondary mb-24">
             The foundation has no financial obligation to its partners. Funding
             and support flow in a single direction: from partners to the Open
             Home Foundation. Commercial partners, however, are allowed to create
             products that license Open Home Foundation brands. They may also
             collaborate with Open Home Foundation employees to ensure general
             interoperability, and alignment with the foundation’s guiding
-            principles.<br /><br />
+            principles.
+          </p>
+          <p class="text-secondary">
             Apollo Automation and Nabu Casa are the Open Home Foundation’s
             current commercial partners. Each is contractually required to
             contribute a majority of its net profits from licensed products to
@@ -41,111 +47,17 @@ import Icon from "../components/Icon.astro";
   </section>
   <section id="support-our-work">
     <div class="container">
-      <h2 class="text-center mb-64">How you can support our work</h2>
       <div class="cards grid">
-        <div class="card col-s-12 col-m-4">
+        <div class="card col-s-12 col-m-8 col-m-offset-3">
           <div class="card-header">
-            <p>Contribute to an open source project</p>
+            <p>Help keep the open home open</p>
           </div>
           <div class="card-content">
             <p>
-              There’s no need to go through the Open Home Foundation to <strong
-                >contribute code, translations, designs, or
-                documentation</strong
-              > to any of our projects. Or even a project that isn’t ours—as long
-              as it is maintained in the service of smart home privacy, choice,
-              and sustainability. <br /><br />
-              Keep an eye out for our open calls for priority projects that need
-              extra help. Or support a maintainer’s work directly through a
-              GitHub sponsorship page, Ko-fi, or any other sponsorship platform.
+              Contribute to a project, shop with our partners, or fund our work
+              as an organization. Pick the way that suits you.
             </p>
-            <a
-              href="https://github.com/openhomefoundation"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="button"
-            >
-              Check out our projects
-            </a>
-          </div>
-        </div>
-        <div class="card col-s-12 col-m-4">
-          <div class="card-header">
-            <p>Shop to support us</p>
-          </div>
-          <div class="card-content">
-            <p>
-              If you're building your smart home, subscribing to <a
-                href="https://www.home-assistant.io/cloud/"
-                target="_blank"
-                rel="noopener noreferrer"
-                ><strong>Home Assistant Link</strong></a
-              > or buying official <a
-                href="https://www.home-assistant.io/"
-                target="_blank"
-                rel="noopener noreferrer"
-                ><strong>Home Assistant</strong></a
-              > or <a
-                href="https://esphome.io/"
-                target="_blank"
-                rel="noopener noreferrer"
-                ><strong>ESPHome</strong></a
-              > products from our <a
-                href="https://www.openhomefoundation.org/supporters/"
-                target="_blank"
-                rel="noopener noreferrer"
-                ><strong>commercial partners</strong></a
-              > is a great start. This helps fund the partner fees that pay the
-              salaries of people working on <strong>Open Home Foundation</strong> projects and collaborations.
-            </p>
-            <p>
-              You can also check out our <a
-                href="https://store.openhomefoundation.org/"
-                target="_blank"
-                rel="noopener noreferrer"
-                ><strong>merch store</strong></a
-              >! Browse ethically made apparel and accessories, and grab
-              something you love. Every purchase contributes to our mission.
-            </p>
-
-            <a
-              href="https://store.openhomefoundation.org/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="button"
-            >
-              Explore store
-            </a>
-          </div>
-        </div>
-        <div class="card col-s-12 col-m-4">
-          <div class="card-header">
-            <p>Get in touch about donating</p>
-          </div>
-          <div class="card-content">
-            <p>
-              We're actively seeking the sustained financial support of
-              organizations that believe in our mission to fight for the
-              principles of privacy, choice, and sustainability for smart homes.
-              So if you're a large organization interested in making a
-              significant donation to the <strong>Open Home Foundation</strong>,
-              or one of our projects, take a look at our <a
-                href="/assets/documents/open-home-foundation-donation-tiers-2026-2027-30-nov-2026.pdf"
-                target="_blank"
-                rel="noopener noreferrer"
-                ><strong>donation tiers</strong></a
-              > and get in touch.
-            </p>
-            <p>
-              <strong>Imagine what we can accomplish together!</strong>
-            </p>
-            <a
-              href="mailto:fundraising@openhomefoundation.org"
-              class="button copy-email"
-              aria-label="Get in touch - click to copy email address"
-            >
-              Get in touch
-            </a>
+            <a href="/support/" class="button">How to support us</a>
           </div>
         </div>
       </div>
