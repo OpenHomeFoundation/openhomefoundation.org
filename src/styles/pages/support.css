@@ -112,10 +112,6 @@
   color: var(--secondary-text-color);
 }
 
-#why-support .card-content {
-  padding: 32px;
-}
-
 /* Individuals / organizations switch, after the price toggle on
    home-assistant.io/link/. */
 #support-our-work .audience-switch:not([hidden]) {
