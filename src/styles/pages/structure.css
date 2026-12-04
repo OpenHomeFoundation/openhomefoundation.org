@@ -46,12 +46,6 @@
   align-items: center;
 }
 
-@media (min-width: 768px) {
-  #support-our-work .card:nth-child(2) {
-    order: -1;
-  }
-}
-
 /* Supporters */
 
 #supporters h2+p {
