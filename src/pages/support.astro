@@ -26,8 +26,96 @@ import Icon from "../components/Icon.astro";
         </div>
       </div>
     </section>
+    <section id="why-support">
+      <div class="container">
+        <h2 class="text-center mb-24">Why support the Open Home Foundation</h2>
+        <div class="grid mb-48">
+          <div class="col-s-12 col-m-8 col-m-offset-3 text-center">
+            <p class="text-secondary balance">
+              People around the world rely on open source to run their smart homes
+              without giving up control. Keeping that software open, private,
+              and well maintained takes sustained funding.
+            </p>
+          </div>
+        </div>
+        <div class="cards grid">
+          <div class="card col-s-12 col-m-6">
+            <div class="card-header">
+              <Icon name="principle-open" />
+              <h3>Keep the open home independent</h3>
+              <p>Protected from buyouts and abandonware.</p>
+            </div>
+            <div class="card-content">
+              <p>
+                The foundation owns more than 250 smart home projects, standards, drivers, and libraries. No company can buy them, close them, or let them die, so they stay open for everyone.
+              </p>
+            </div>
+          </div>
+          <div class="card col-s-12 col-m-6">
+            <div class="card-header">
+              <Icon name="foundation-support" />
+              <h3>Fund the people who build it</h3>
+              <p>Full-time work on open source.</p>
+            </div>
+            <div class="card-content">
+              <p>
+                Your support helps pay more than 50 full-time employees working on Home Assistant, ESPHome, Music Assistant, and the standards and libraries behind them.
+              </p>
+            </div>
+          </div>
+          <div class="card col-s-12 col-m-6">
+            <div class="card-header">
+              <Icon name="principle-feedback" />
+              <h3>Strengthen the wider ecosystem</h3>
+              <p>Beyond our own projects.</p>
+            </div>
+            <div class="card-content">
+              <p>
+                We fund and collaborate on projects we don’t own, like WLED, Rhasspy, and Zigbee2MQTT, and support the open source projects our work depends on, like Alpine Linux and Buildroot.
+              </p>
+            </div>
+          </div>
+          <div class="card col-s-12 col-m-6">
+            <div class="card-header">
+              <Icon name="principle-privacy" />
+              <h3>Stand up for the open home</h3>
+              <p>Privacy, choice, and sustainability.</p>
+            </div>
+            <div class="card-content">
+              <p>
+                We advocate for open standards and open source in the smart home, with the public, with policymakers, and with the companies making smart home devices and services.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
     <section id="support-our-work">
       <div class="container">
+        <div class="audience-switch mb-64" role="tablist" aria-label="Ways to support us" hidden>
+          <button
+            type="button"
+            role="tab"
+            id="tab-individuals"
+            aria-controls="panel-individuals"
+            aria-selected="true"
+            class="button"
+          >
+            For individuals
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-organizations"
+            aria-controls="panel-organizations"
+            aria-selected="false"
+            tabindex="-1"
+            class="button button-outline"
+          >
+            For organizations
+          </button>
+        </div>
+        <div id="panel-individuals" role="tabpanel" aria-labelledby="tab-individuals">
         <h2 class="text-center mb-24">Shop to support us</h2>
         <div class="grid mb-48">
           <div class="col-s-12 col-m-8 col-m-offset-3 text-center">
@@ -147,6 +235,8 @@ import Icon from "../components/Icon.astro";
           </div>
         </div>
 
+        </div>
+        <div id="panel-organizations" role="tabpanel" aria-labelledby="tab-organizations">
         <h2 class="text-center mb-48">Get in touch about donating</h2>
         <div class="cards grid">
           <div class="card col-s-12">
@@ -218,6 +308,7 @@ import Icon from "../components/Icon.astro";
               </div>
             </div>
           </div>
+        </div>
         </div>
       </div>
     </section>
@@ -356,4 +447,7 @@ import Icon from "../components/Icon.astro";
       </div>
     </section>
   </div>
+  <script>
+    import "../scripts/support-audience.js";
+  </script>
 </Base>

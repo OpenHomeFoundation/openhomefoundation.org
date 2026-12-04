@@ -88,3 +88,55 @@
     justify-content: center;
   }
 }
+
+/* Why support us: icon cards, as in the home page's principles. */
+#why-support {
+  padding-top: 100px;
+  padding-bottom: 20px;
+}
+
+#why-support .cards {
+  align-items: stretch;
+}
+
+#why-support .card-header svg {
+  width: 40px;
+  height: 40px;
+  color: var(--primary-color);
+}
+
+#why-support .card-header h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+#why-support .card-header p {
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--secondary-text-color);
+}
+
+#why-support .card-content {
+  padding: 32px;
+}
+
+/* Individuals / organizations switch. */
+#support-our-work .audience-switch:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+/* The selected tab keeps its fill on hover and focus, and focus gets a ring,
+   so the selection stays readable. */
+#support-our-work .audience-switch [aria-selected="true"]:hover,
+#support-our-work .audience-switch [aria-selected="true"]:focus-visible {
+  background-color: var(--primary-color);
+  color: var(--on-primary-color);
+}
+
+#support-our-work .audience-switch [role="tab"]:focus-visible {
+  outline: 3px solid var(--dark-blue-color);
+  outline-offset: 3px;
+}
