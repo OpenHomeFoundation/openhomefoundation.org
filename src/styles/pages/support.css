@@ -39,7 +39,7 @@
   flex: 1;
 }
 
-#support-our-work .equal-cards .card-content .button {
+#support-our-work .equal-cards .card-content > .button {
   margin-top: auto;
 }
 
@@ -50,7 +50,16 @@
   object-fit: cover;
 }
 
-/* Contribute card: links to each project's contributor docs. */
-#support-our-work .contribute-links li a {
-  font-weight: 500;
+/* Contribute card: a 2x2 grid of links to each project's contributor docs. */
+#support-our-work .contribute-buttons {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+#support-our-work .contribute-buttons .button {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 16px;
 }
