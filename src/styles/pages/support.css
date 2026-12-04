@@ -1,5 +1,5 @@
 /* Support page. Its components come from other pages' CSS (the hero from
-   #how-we-are-funded, the cards from #support-our-work, the FAQ from #faq via .faq);
+   #how-we-are-funded, the cards from #support-panels, the FAQ from #faq via .faq);
    this file adds the section spacing and the card layouts. */
 
 #more-ways-to-help {
@@ -20,24 +20,24 @@
 
 /* Cards in a row share one height, with their buttons lined up at the
    bottom. The shop cards also carry an image on top. */
-#support-our-work .equal-cards {
+#support-panels .equal-cards {
   align-items: stretch;
 }
 
-#support-our-work .equal-cards .card {
+#support-panels .equal-cards .card {
   display: flex;
   flex-direction: column;
 }
 
-#support-our-work .equal-cards .card-content {
+#support-panels .equal-cards .card-content {
   flex: 1;
 }
 
-#support-our-work .equal-cards .card-content > .button {
+#support-panels .equal-cards .card-content > .button {
   margin-top: auto;
 }
 
-#support-our-work .shop-cards .card > img {
+#support-panels .shop-cards .card > img {
   display: block;
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -45,7 +45,7 @@
 }
 
 /* Contribute card: a 2x2 grid of links to each project's contributor docs. */
-#support-our-work .contribute-buttons {
+#support-panels .contribute-buttons {
   display: grid;
   width: 100%;
   max-width: 560px;
@@ -53,38 +53,38 @@
   gap: 16px;
 }
 
-#support-our-work .contribute-buttons .button {
+#support-panels .contribute-buttons .button {
   justify-content: center;
   align-items: center;
   text-align: center;
   padding: 16px;
 }
 
-#support-our-work .card-columns {
+#support-panels .card-columns {
   width: 100%;
   align-items: center;
   row-gap: 32px;
 }
 
 @media (min-width: 768px) {
-  #support-our-work .card-columns {
+  #support-panels .card-columns {
     column-gap: 48px;
     text-align: left;
   }
 }
 
-#support-our-work .card-buttons {
+#support-panels .card-buttons {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
 }
 
-#support-our-work .donation-tiers li {
+#support-panels .donation-tiers li {
   color: var(--secondary-text-color);
 }
 
 @media (max-width: 767px) {
-  #support-our-work .card-buttons {
+  #support-panels .card-buttons {
     justify-content: center;
   }
 }
@@ -171,4 +171,36 @@
   #support-our-work .audience-switch [role="tab"] {
     padding: 8px 16px;
   }
+}
+
+/* The switch closes the gradient band; each panel below it is its own band. */
+#support-our-work {
+  padding-bottom: 64px;
+}
+
+#support-panels .support-panel {
+  padding-top: 100px;
+}
+
+/* Organizations panel: dark band. Cards get an opaque background, because
+   the translucent default turns muddy on dark blue. */
+#panel-organizations .support-panel h2 {
+  color: var(--on-dark-color);
+}
+
+#panel-organizations .card {
+  background: var(--light-grey-color);
+}
+
+/* Individuals panel: the FAQ on a bright band. */
+.faq-light h2 {
+  color: var(--primary-text-color);
+}
+
+.faq-light .question {
+  color: var(--primary-text-color);
+}
+
+.faq-light .answer {
+  color: var(--secondary-text-color);
 }

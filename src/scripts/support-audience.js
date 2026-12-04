@@ -1,24 +1,18 @@
 // Individuals / organizations switch on /support/. Without JavaScript both
-// panels and both FAQ bands stay visible and the switch stays hidden. #organizations or
+// panels stay visible and the switch stays hidden. #organizations or
 // #individuals in the URL opens that panel.
 const tablist = document.querySelector(".audience-switch");
 
 if (tablist) {
   const tabs = [...tablist.querySelectorAll('[role="tab"]')];
-  // A tab can control several elements (its panel and its FAQ band).
-  const panels = tabs.map((tab) =>
-    tab
-      .getAttribute("aria-controls")
-      .split(/\s+/)
-      .map((id) => document.getElementById(id)),
-  );
+  const panels = tabs.map((tab) => document.getElementById(tab.getAttribute("aria-controls")));
 
   const select = (index, { focus = false, updateHash = false } = {}) => {
     tabs.forEach((tab, i) => {
       const selected = i === index;
       tab.setAttribute("aria-selected", String(selected));
       tab.tabIndex = selected ? 0 : -1;
-      panels[i].forEach((el) => (el.hidden = !selected));
+      panels[i].hidden = !selected;
     });
     if (focus) tabs[index].focus();
     if (updateHash) history.replaceState(null, "", `#${tabs[index].id.replace("tab-", "")}`);
