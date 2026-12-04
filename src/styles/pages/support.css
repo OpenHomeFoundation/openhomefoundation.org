@@ -178,14 +178,15 @@
   padding-top: 100px;
 }
 
-/* Organizations panel: dark band. Cards get an opaque background, because
-   the translucent default turns muddy on dark blue. */
+/* Organizations panel: dark band. Cards get an opaque content background,
+   because the translucent default turns muddy on dark blue; the header keeps
+   its light grey, so they read like the site's other cards. */
 #panel-organizations .support-panel h2 {
   color: var(--on-dark-color);
 }
 
 #panel-organizations .card {
-  background: var(--light-grey-color);
+  background: var(--white-color);
 }
 
 /* Individuals panel: the FAQ on a bright band. */
@@ -217,10 +218,6 @@
   font-weight: 500;
 }
 
-#panel-organizations .tier-cards .card-header {
-  padding-bottom: 24px;
-}
-
 #panel-organizations .tier-from {
   margin-top: 8px;
   font-size: 16px;
@@ -235,9 +232,15 @@
   color: var(--primary-text-color);
 }
 
-#panel-organizations .tier-cards .card-content {
-  padding: 24px 32px 32px;
-  border-top: 1px solid rgba(9, 41, 59, 0.1);
+#panel-organizations .tier-benefits {
+  width: 100%;
+  padding-left: 20px;
+  list-style: disc;
+  text-align: left;
+}
+
+#panel-organizations .tier-benefits li {
+  margin-bottom: 8px;
 }
 
 #panel-organizations .donate-buttons {
