@@ -45,34 +45,6 @@
 }
 
 /* Contribute card: a 2x2 grid of links to each project's contributor docs. */
-#support-panels .contribute-buttons {
-  display: grid;
-  width: 100%;
-  max-width: 560px;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-}
-
-#support-panels .contribute-buttons .button {
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 16px;
-}
-
-#support-panels .card-columns {
-  width: 100%;
-  align-items: center;
-  row-gap: 32px;
-}
-
-@media (min-width: 768px) {
-  #support-panels .card-columns {
-    column-gap: 48px;
-    text-align: left;
-  }
-}
-
 #support-panels .card-buttons {
   display: flex;
   flex-wrap: wrap;
@@ -285,4 +257,34 @@
 #panel-organizations .donate-note a {
   color: var(--on-dark-color);
   text-decoration-color: currentColor;
+}
+
+/* Contribute: one card per project, logo in the header. */
+/* The project wordmarks are white, made for dark backgrounds (as on
+   /projects), so these headers are dark blue. */
+#support-panels .project-cards .card-header {
+  background: var(--dark-blue-color);
+  color: var(--on-dark-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 128px;
+}
+
+#support-panels .project-cards .card-header img {
+  height: 32px;
+  max-width: 100%;
+  margin-bottom: 0;
+}
+
+#support-panels .project-cards .card-header svg {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 0;
+  fill: var(--primary-color);
+}
+
+#support-panels .project-cards .card-header p {
+  margin-top: 4px;
 }
