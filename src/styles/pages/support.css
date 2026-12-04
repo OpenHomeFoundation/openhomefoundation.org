@@ -86,7 +86,7 @@
 
 /* Individuals / organizations switch, after the price toggle on
    home-assistant.io/link/. */
-#support-our-work .audience-switch {
+#support-audience .audience-switch {
   display: flex;
   gap: 8px;
   width: fit-content;
@@ -96,7 +96,7 @@
   box-shadow: inset 0 0 0 1px rgba(9, 41, 59, 0.15);
 }
 
-#support-our-work .audience-switch [role="tab"] {
+#support-audience .audience-switch [role="tab"] {
   padding: 8px 24px;
   border: 1px solid transparent;
   border-radius: 80px;
@@ -112,52 +112,52 @@
     color 180ms ease-in-out;
 }
 
-#support-our-work .audience-switch [role="tab"][aria-selected="true"] {
+#support-audience .audience-switch [role="tab"][aria-selected="true"] {
   background: var(--dark-blue-color);
   border-color: var(--dark-blue-color);
   color: var(--light-grey-color);
 }
 
-#support-our-work .audience-switch [role="tab"][aria-selected="false"]:hover {
+#support-audience .audience-switch [role="tab"][aria-selected="false"]:hover {
   border-color: var(--dark-blue-color);
 }
 
-#support-our-work .audience-switch [role="tab"]:focus-visible {
+#support-audience .audience-switch [role="tab"]:focus-visible {
   outline: 3px solid var(--primary-color);
   outline-offset: 2px;
 }
 
-#support-our-work .audience-switch [role="tab"] {
+#support-audience .audience-switch [role="tab"] {
   white-space: nowrap;
 }
 
 @media (max-width: 480px) {
-  #support-our-work .audience-switch [role="tab"] {
+  #support-audience .audience-switch [role="tab"] {
     padding: 8px 16px;
   }
 }
 
 /* The switch sits on its own band, colored like the selected panel, so it
    reads as the top of that panel. */
-#support-our-work {
+#support-audience {
   padding-top: 100px;
   padding-bottom: 0;
   background: var(--primary-background-color);
 }
 
-#support-our-work[data-audience="organizations"] {
+#support-audience[data-audience="organizations"] {
   background: var(--dark-blue-color);
 }
 
-#support-our-work[data-audience="organizations"] .audience-switch {
+#support-audience[data-audience="organizations"] .audience-switch {
   box-shadow: inset 0 0 0 1px rgba(237, 236, 237, 0.3);
 }
 
-#support-our-work[data-audience="organizations"] .audience-switch [role="tab"] {
+#support-audience[data-audience="organizations"] .audience-switch [role="tab"] {
   color: var(--on-dark-color);
 }
 
-#support-our-work[data-audience="organizations"]
+#support-audience[data-audience="organizations"]
   .audience-switch
   [role="tab"][aria-selected="true"] {
   background: var(--light-grey-color);
@@ -165,7 +165,7 @@
   color: var(--primary-text-color);
 }
 
-#support-our-work[data-audience="organizations"]
+#support-audience[data-audience="organizations"]
   .audience-switch
   [role="tab"][aria-selected="false"]:hover {
   border-color: var(--light-grey-color);
@@ -175,7 +175,7 @@
   padding-top: 100px;
 }
 
-#support-our-work:not([hidden]) ~ [role="tabpanel"] .support-panel {
+#support-audience:not([hidden]) ~ [role="tabpanel"] .support-panel {
   padding-top: 48px;
 }
 
