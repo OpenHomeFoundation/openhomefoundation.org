@@ -66,15 +66,31 @@
   padding: 16px;
 }
 
-#support-our-work .contribute-columns {
+#support-our-work .card-columns {
   width: 100%;
   align-items: center;
   row-gap: 32px;
 }
 
 @media (min-width: 768px) {
-  #support-our-work .contribute-columns {
+  #support-our-work .card-columns {
     column-gap: 48px;
     text-align: left;
+  }
+}
+
+#support-our-work .card-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+#support-our-work .donation-tiers li {
+  color: var(--secondary-text-color);
+}
+
+@media (max-width: 767px) {
+  #support-our-work .card-buttons {
+    justify-content: center;
   }
 }
