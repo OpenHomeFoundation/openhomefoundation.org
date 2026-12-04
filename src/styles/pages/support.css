@@ -24,14 +24,23 @@
   height: 20px;
 }
 
-/* Shop cards: an image on top, and the buttons lined up at the bottom. */
-#support-our-work .shop-cards {
+/* Cards in a row share one height, with their buttons lined up at the
+   bottom. The shop cards also carry an image on top. */
+#support-our-work .equal-cards {
   align-items: stretch;
 }
 
-#support-our-work .shop-cards .card {
+#support-our-work .equal-cards .card {
   display: flex;
   flex-direction: column;
+}
+
+#support-our-work .equal-cards .card-content {
+  flex: 1;
+}
+
+#support-our-work .equal-cards .card-content .button {
+  margin-top: auto;
 }
 
 #support-our-work .shop-cards .card > img {
@@ -41,10 +50,7 @@
   object-fit: cover;
 }
 
-#support-our-work .shop-cards .card-content {
-  flex: 1;
-}
-
-#support-our-work .shop-cards .card-content .button {
-  margin-top: auto;
+/* Contribute card: links to each project's contributor docs. */
+#support-our-work .contribute-links li a {
+  font-weight: 500;
 }
