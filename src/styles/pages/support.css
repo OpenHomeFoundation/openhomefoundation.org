@@ -1,12 +1,6 @@
 /* Support page. Its components come from other pages' CSS (the hero from
-   #how-we-are-funded, the three cards from #support-our-work, project cards
-   from #projects, the FAQ from #faq); this file only sets the spacing of
-   its own sections. */
-
-#contribute-projects {
-  padding-top: 100px;
-  padding-bottom: 100px;
-}
+   #how-we-are-funded, the cards from #support-our-work, the FAQ from #faq);
+   this file adds the section spacing and the card layouts. */
 
 #more-ways-to-help {
   padding-top: 100px;

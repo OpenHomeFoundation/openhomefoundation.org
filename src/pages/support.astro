@@ -1,33 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
 import Icon from "../components/Icon.astro";
-
-const projects = [
-  {
-    name: "Home Assistant",
-    logo: "/assets/images/logo/home-assistant.svg",
-    description:
-      "An open source home automation platform that puts local control and privacy first.",
-    website: "https://www.home-assistant.io/",
-    github: "https://github.com/home-assistant/",
-  },
-  {
-    name: "ESPHome",
-    logo: "/assets/images/logo/esphome.svg",
-    description:
-      "Control ESP32, ESP8266, and other microcontrollers to create custom smart home devices from simple configuration files.",
-    website: "https://esphome.io/",
-    github: "https://github.com/esphome/",
-  },
-  {
-    name: "Music Assistant",
-    logo: "/assets/images/logo/music-assistant.svg",
-    description:
-      "A smart home music and streaming management system for whole-home audio.",
-    website: "https://www.music-assistant.io/",
-    github: "https://github.com/music-assistant/",
-  },
-];
 ---
 
 <Base
@@ -244,64 +217,6 @@ const projects = [
                 </div>
               </div>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <div class="bg-dark-blue">
-    <section id="contribute-projects">
-      <div class="container">
-        <div class="grid">
-          <div class="col-s-12 col-m-8 col-m-offset-3">
-            <h2 class="text-center text-white mb-48">
-              Projects you can contribute to
-            </h2>
-          </div>
-        </div>
-        <div class="grid mb-48">
-          {
-            projects.map((project) => (
-              <div class="col-s-12 col-m-4">
-                <div class="project-card">
-                  <img src={project.logo} alt={project.name} />
-                  <p class="text-light-grey">{project.description}</p>
-                  <div class="actions">
-                    <a
-                      href={project.website}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="button"
-                      aria-label={`Learn more about ${project.name}`}
-                    >
-                      Learn more
-                    </a>
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="button button-icon button-outline-light"
-                      aria-label={`View ${project.name} on GitHub`}
-                    >
-                      <Icon name="github" />
-                    </a>
-                  </div>
-                </div>
-              </div>
-            ))
-          }
-        </div>
-        <div class="grid">
-          <div class="column col-s-12 col-m-8 col-m-offset-3 text-center">
-            <p class="text-light-grey balance mb-32">
-              The foundation also collaborates on projects such as WLED,
-              Zigbee2MQTT, and Rhasspy, and owns and governs more than 250 open
-              standards, drivers, and libraries.
-            </p>
-            <a href="/projects/" class="button button-outline-light"
-              >See all projects</a
-            >
           </div>
         </div>
       </div>

@@ -21,8 +21,7 @@
   color: var(--light-grey-color);
 }
 
-#projects .project-card,
-#contribute-projects .project-card {
+#projects .project-card {
   padding: 64px 48px;
   text-align: center;
   display: flex;
@@ -35,21 +34,18 @@
   height: 100%;
 }
 
-#projects .project-card p,
-#contribute-projects .project-card p {
+#projects .project-card p {
   font-size: 16px;
   font-weight: 300;
   margin-bottom: 24px;
 }
 
-#projects .project-card img,
-#contribute-projects .project-card img {
+#projects .project-card img {
   height: 36px;
   margin-bottom: 24px;
 }
 
-#projects .project-card .actions,
-#contribute-projects .project-card .actions {
+#projects .project-card .actions {
   display: flex;
   flex-direction: row;
   align-items: center;
