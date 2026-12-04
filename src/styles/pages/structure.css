@@ -17,6 +17,13 @@
   }
 }
 
+/* Keep the spinning poly lines behind the content, as on /research. */
+#how-we-are-funded .container > :not(.poly),
+#support-intro .container > :not(.poly) {
+  position: relative;
+  z-index: 1;
+}
+
 #how-we-are-funded p,
 #support-intro p {
   width: 100%;
