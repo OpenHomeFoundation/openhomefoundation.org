@@ -120,23 +120,55 @@
   padding: 32px;
 }
 
-/* Individuals / organizations switch. */
+/* Individuals / organizations switch, after the price toggle on
+   home-assistant.io/link/. */
 #support-our-work .audience-switch:not([hidden]) {
   display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 16px;
+  gap: 8px;
+  width: fit-content;
+  margin-inline: auto;
+  padding: 4px;
+  border-radius: 80px;
+  box-shadow: inset 0 0 0 1px rgba(9, 41, 59, 0.15);
 }
 
-/* The selected tab keeps its fill on hover and focus, and focus gets a ring,
-   so the selection stays readable. */
-#support-our-work .audience-switch [aria-selected="true"]:hover,
-#support-our-work .audience-switch [aria-selected="true"]:focus-visible {
-  background-color: var(--primary-color);
-  color: var(--on-primary-color);
+#support-our-work .audience-switch [role="tab"] {
+  padding: 8px 24px;
+  border: 1px solid transparent;
+  border-radius: 80px;
+  background: transparent;
+  color: var(--primary-text-color);
+  font-family: Biotif;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  transition:
+    background-color 180ms ease-in-out,
+    border-color 180ms ease-in-out,
+    color 180ms ease-in-out;
+}
+
+#support-our-work .audience-switch [role="tab"][aria-selected="true"] {
+  background: var(--dark-blue-color);
+  border-color: var(--dark-blue-color);
+  color: var(--light-grey-color);
+}
+
+#support-our-work .audience-switch [role="tab"][aria-selected="false"]:hover {
+  border-color: var(--dark-blue-color);
 }
 
 #support-our-work .audience-switch [role="tab"]:focus-visible {
-  outline: 3px solid var(--dark-blue-color);
-  outline-offset: 3px;
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+#support-our-work .audience-switch [role="tab"] {
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  #support-our-work .audience-switch [role="tab"] {
+    padding: 8px 16px;
+  }
 }

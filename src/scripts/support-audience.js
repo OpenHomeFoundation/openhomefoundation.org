@@ -12,7 +12,6 @@ if (tablist) {
       const selected = i === index;
       tab.setAttribute("aria-selected", String(selected));
       tab.tabIndex = selected ? 0 : -1;
-      tab.classList.toggle("button-outline", !selected);
       panels[i].hidden = !selected;
     });
     if (focus) tabs[index].focus();
