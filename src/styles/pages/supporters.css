@@ -147,7 +147,8 @@
 #supporters p.subtitle,
 #who-we-support p.subtitle,
 #powering-our-mission p.subtitle,
-#partners-and-donors p.subtitle {
+#partners-and-donors p.subtitle,
+#support-intro p.subtitle {
   color: var(--dark-grey-color);
   font-size: 24px;
   font-weight: 300;
