@@ -219,8 +219,7 @@
 }
 
 /* Tier name as the badge from /supporters (shared .tier-badge rules live in
-   supporters.css). Gold and Silver have colors there; Bronze and Platinum
-   fall back to the default grey badge. */
+   supporters.css). */
 #panel-organizations .tier-badge {
   display: inline-flex;
 }

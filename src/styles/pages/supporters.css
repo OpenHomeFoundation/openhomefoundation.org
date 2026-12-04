@@ -41,6 +41,19 @@
   color: #082739;
 }
 
+/* Not used on /supporters yet; the /support tier cards show all four. */
+#supporters .standard-card .tags span.bronze,
+.tier-badge.bronze {
+  background-color: #CD8B57;
+  color: #082739;
+}
+
+#supporters .standard-card .tags span.platinum,
+.tier-badge.platinum {
+  background-color: #B4C6D0;
+  color: #082739;
+}
+
 #supporters .standard-card .supporter-logo {
   margin-bottom: 30px;
 }
