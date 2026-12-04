@@ -1,16 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
 import Icon from "../components/Icon.astro";
-import SupporterCard from "../components/SupporterCard.astro";
-import {
-  partners,
-  donors,
-  services,
-  supported,
-  donationTiersPdf,
-  partnerCols,
-  donorCols,
-} from "../lib/supporters";
 
 const projects = [
   {
@@ -42,7 +32,7 @@ const projects = [
 
 <Base
   title="How you can support our work"
-  description="Contribute to an open source project, shop with our commercial partners, or fund the Open Home Foundation as an organization. See where your support goes."
+  description="Contribute to an open source project, shop with our commercial partners, or fund the Open Home Foundation as an organization."
 >
   <div class="bg-gradient-agreement-header">
     <section id="support-intro">
@@ -227,144 +217,6 @@ const projects = [
             >
           </div>
         </div>
-      </div>
-    </section>
-  </div>
-
-  <div class="bg-gradient-agreement-header">
-    <section id="partners-and-donors">
-      <div class="container">
-        <h2 class="text-center mb-64">Our commercial partners and donors</h2>
-        <div class="grid mb-24">
-          {
-            partners.map((partner, i) => (
-              <div class={partnerCols(i)}>
-                <SupporterCard supporter={partner} kind="partner" />
-              </div>
-            ))
-          }
-        </div>
-        <div class="grid mb-48">
-          {
-            donors.map((donor, i) => (
-              <div class={donorCols(i)}>
-                <SupporterCard supporter={donor} kind="donor" />
-              </div>
-            ))
-          }
-        </div>
-        <div class="grid">
-          <div class="column col-s-12 col-m-8 col-m-offset-3 text-center">
-            <p class="text-secondary balance mb-16">
-              Organizations can fund our work at one of the tiers in our <a
-                href={donationTiersPdf}
-                target="_blank"
-                rel="noopener noreferrer">donation tiers for 2026–2027</a
-              >.
-            </p>
-            <p class="text-secondary balance mb-32">
-              <strong>TODO:</strong> amounts and benefits for each tier, from the
-              2026–2027 donation tiers document.
-            </p>
-            <a href="/supporters/" class="button button-outline"
-              >Meet all our supporters</a
-            >
-          </div>
-        </div>
-      </div>
-    </section>
-  </div>
-
-  <div class="bg-dark-blue">
-    <section id="where-support-goes">
-      <div class="container">
-        <div class="grid mb-48">
-          <div class="col-s-12 col-m-8 col-m-offset-3 text-center">
-            <h2 class="text-white mb-32">Where support goes</h2>
-            <p class="text-grey balance">
-              Funding and support flow in a single direction: from partners and
-              donors to the Open Home Foundation. The foundation has no
-              financial obligation to its partners.
-            </p>
-          </div>
-        </div>
-        <div class="grid mb-96">
-          <div class="col-s-12 col-m-4">
-            <div class="standard-card">
-              <h3>Partners and donors</h3>
-              <p>
-                Commercial partners contribute a majority of their net profits
-                from licensed products. Organizations donate directly.
-              </p>
-            </div>
-          </div>
-          <div class="col-s-12 col-m-4">
-            <div class="standard-card">
-              <h3>The Open Home Foundation</h3>
-              <p>
-                A tax-exempt, non-profit <i>Stiftung</i> (“foundation”) based in Switzerland.
-              </p>
-            </div>
-          </div>
-          <div class="col-s-12 col-m-4">
-            <div class="standard-card">
-              <h3>The work</h3>
-              <p>
-                More than 50 full-time employees, collaborations on external
-                projects, and donations to causes consistent with our
-                principles.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <h3 class="text-center text-white mb-16">Who we support</h3>
-        <p class="text-center text-grey balance mb-32">
-          We provide financial and other support to these projects.
-        </p>
-        <div class="grid mb-96">
-          {
-            supported.map((org) => (
-              <div class="col-s-12 col-m-4">
-                <a
-                  class="standard-card"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  href={org.url}
-                >
-                  <Icon name="arrow_outward" />
-                  <h3>{org.name}</h3>
-                </a>
-              </div>
-            ))
-          }
-        </div>
-
-        <h3 class="text-center text-white mb-16">Who powers our mission</h3>
-        <p class="text-center text-grey balance mb-32">
-          These organizations provide services for free.
-        </p>
-        <div class="grid mb-64">
-          {
-            services.map((org) => (
-              <div class="col-s-12 col-m-4">
-                <a
-                  class="standard-card"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  href={org.url}
-                >
-                  <Icon name="arrow_outward" />
-                  <h3>{org.name}</h3>
-                </a>
-              </div>
-            ))
-          }
-        </div>
-
-        <p class="text-center text-grey balance">
-          <strong>TODO:</strong> link to our financial reports, if they are published.
-        </p>
       </div>
     </section>
   </div>

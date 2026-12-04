@@ -1,16 +1,13 @@
 /* Support page. Its components come from other pages' CSS (the hero from
    #how-we-are-funded, the three cards from #support-our-work, project cards
-   from #projects, partner and donor cards from #supporters, the dark-band
-   cards from #standards, the FAQ from #faq); this file only sets the
-   spacing of its own sections. */
+   from #projects, the FAQ from #faq); this file only sets the spacing of
+   its own sections. */
 
-#contribute-projects,
-#where-support-goes {
+#contribute-projects {
   padding-top: 100px;
   padding-bottom: 100px;
 }
 
-#partners-and-donors,
 #more-ways-to-help {
   padding-top: 100px;
   padding-bottom: 80px;
