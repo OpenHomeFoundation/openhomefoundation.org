@@ -53,6 +53,8 @@
 /* Contribute card: a 2x2 grid of links to each project's contributor docs. */
 #support-our-work .contribute-buttons {
   display: grid;
+  width: 100%;
+  max-width: 560px;
   grid-template-columns: repeat(2, 1fr);
   gap: 16px;
 }
