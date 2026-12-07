@@ -12,7 +12,7 @@ category: "Announcements"
 
 Everything we do at the Open Home Foundation is made possible by people choosing to give their time, code, and resources freely to make smart homes better for everyone. We look after more than 250 projects and standards for the community, many entrusted to us by the people who built them — and as of today, there’s one more.
 
-We’re thrilled to announce that Jonas Niesner and Gabriel Lackermeier, the creators of OpenDisplay, have donated their open standard for wireless e-paper displays to the Open Home Foundation&nbsp;🎉
+We’re thrilled to announce that Jonas Niesner and Gabriel Lackermeier, the creators of [OpenDisplay](https://opendisplay.org/), have donated their open standard for wireless e-paper displays to the Open Home Foundation&nbsp;🎉
 
 <!--more-->
 
