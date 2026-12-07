@@ -12,7 +12,7 @@ category: "Announcements"
 
 Everything we do at the Open Home Foundation is made possible by people choosing to give their time, code, and resources freely to make smart homes better for everyone. We look after more than 250 projects and standards for the community, many entrusted to us by the people who built them — and as of today, there’s one more.
 
-We’re thrilled to announce that Jonas Niesner and Gabriel Lackermeier, the creators of OpenDisplay, have donated their open standard for wireless e-paper displays to the Open Home Foundation&nbsp;🎉
+We’re thrilled to announce that Jonas Niesner and Gabriel Lackermeier, the creators of [OpenDisplay](https://opendisplay.org/), have donated their open standard for wireless e-paper displays to the Open Home Foundation&nbsp;🎉
 
 <!--more-->
 
@@ -39,7 +39,7 @@ The same goes the other way: when manufacturers build e-paper displays with Open
 
 ## Join the e-paper party
 
-For Home Assistant users, a wireless e-paper display running OpenDisplay means you can put a screen anywhere in the home – with no need for cables or nearby sockets – and control it over Bluetooth [using the proxies you probably already have](/blog/proxy-all-the-things-no-device-left-behind/). And if you’re unfamiliar with e-paper and wondering why you’d want it in the first place, welcome to your next rabbit hole…
+For Home Assistant users, a wireless e-paper display running [OpenDisplay](https://www.home-assistant.io/integrations/opendisplay/) means you can put a screen anywhere in the home – with no need for cables or nearby sockets – and control it over Bluetooth [using the proxies you probably already have](/blog/proxy-all-the-things-no-device-left-behind/). And if you’re unfamiliar with e-paper and wondering why you’d want it in the first place, welcome to your next rabbit hole…
 
 We’re (huuuuge) fans of e-paper: it’s readable in any light, only uses power when the image changes, and can run for years on one charge. Not to mention all the cool things you can do with it when paired with OpenDisplay, like making picture frames with auto-updating artwork, setting up a medicine reminder with a button to mark each pill as taken, or putting up a mini-weather display in your wardrobe so you know when to grab a coat.
 
