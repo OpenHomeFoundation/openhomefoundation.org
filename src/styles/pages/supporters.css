@@ -39,6 +39,11 @@
   color: #082739;
 }
 
+#supporters .standard-card .tags span.bronze {
+  background-color: #CD7F32;
+  color: #082739;
+}
+
 #supporters .standard-card .supporter-logo {
   margin-bottom: 30px;
 }
