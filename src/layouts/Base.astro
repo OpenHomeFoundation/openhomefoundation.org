@@ -1,7 +1,7 @@
 ---
 import Navbar from "../components/Navbar.astro";
 import Footer from "../components/Footer.astro";
-import { SITE_URL, SITE_NAME, THEME_COLOR, MASTODON_PROFILE_URL, DEFAULT_DESCRIPTION } from "../lib/site";
+import { DEPLOY_URL, SITE_URL, SITE_NAME, THEME_COLOR, MASTODON_PROFILE_URL, DEFAULT_DESCRIPTION } from "../lib/site";
 // Swiper's core CSS is global on purpose: besides the carousels, several
 // pages (documents, supporters) reuse .swiper-slide for card layout.
 import "swiper/css";
@@ -47,7 +47,7 @@ const pageUrl = externalUrl || `${SITE_URL}${Astro.url.pathname}`;
 const fullDescription = description || DEFAULT_DESCRIPTION;
 
 const og = ogImage || "/assets/images/opengraph.jpg";
-const ogImageUrl = og.includes("://") ? og : `${SITE_URL}${og}`;
+const ogImageUrl = og.includes("://") ? og : `${DEPLOY_URL}${og}`;
 
 ---
 
