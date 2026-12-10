@@ -1,6 +1,6 @@
 import { getCollection, getEntry, type CollectionEntry } from "astro:content";
 import { AUTHORS, postUrl } from "./blog";
-import { SITE_URL } from "./site";
+import { DEPLOY_URL } from "./site";
 
 export type Project = CollectionEntry<"researchProjects">;
 export type Output = CollectionEntry<"researchOutputs">;
@@ -72,7 +72,7 @@ export function projectUrl(slug: string): string {
 }
 
 export function projectOgImage(project: Project): string {
-  return project.data.ogImage ?? `https://assets.openhomefoundation.org/opengraph?url=${SITE_URL}${projectUrl(project.id)}`;
+  return project.data.ogImage ?? `https://assets.openhomefoundation.org/opengraph?url=${DEPLOY_URL}${projectUrl(project.id)}`;
 }
 
 const MONTH_YEAR = new Intl.DateTimeFormat("en-US", {

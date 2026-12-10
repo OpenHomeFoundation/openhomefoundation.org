@@ -1,6 +1,6 @@
 import { getCollection, type CollectionEntry } from "astro:content";
 import authors from "../data/authors.yml";
-import { SITE_URL } from "./site";
+import { DEPLOY_URL } from "./site";
 
 export type Post = CollectionEntry<"blog">;
 
@@ -43,11 +43,12 @@ export function readingTime(post: Post): number {
 /**
  * The OpenGraph image for a post. Posts without an explicit og_image fall
  * back to the dynamic OG image service, pointed at the crosspost source for
- * external posts and at the post's own URL otherwise.
+ * external posts and at the post's own URL otherwise (the deploy preview URL
+ * on previews, so the image reflects the preview build).
  */
 export function ogImage(post: Post): string {
   if (post.data.og_image) return post.data.og_image;
-  const target = post.data.external_url ?? `${SITE_URL}${postUrl(post)}`;
+  const target = post.data.external_url ?? `${DEPLOY_URL}${postUrl(post)}`;
   return `https://assets.openhomefoundation.org/opengraph?url=${target}`;
 }
 
