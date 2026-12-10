@@ -86,7 +86,7 @@ The poster’s title – “Friction as a feature?” – caught the attention o
 
 *Aditya Nooka presenting “Friction as a Feature?” at ACM ISS 2026, Politecnico di Torino.*
 
-For some visitors, the poster came with an “aha” moment: they hadn’t come across the Open Home Foundation before, or realized there’s a nonprofit behind Home Assistant. Conversations like this are a big part of why we attend academic conferences: to share what we’ve learned, pick up ideas from other researchers, and move the smart home forward for everyone.
+For some visitors, the poster came with an “aha” moment: they hadn’t come across the Open Home Foundation before, or realized there’s a non-profit behind Home Assistant. Conversations like this are a big part of why we attend academic conferences: to share what we’ve learned, pick up ideas from other researchers, and move the smart home forward for everyone.
 
 Today’s studies lead to tomorrow’s smart home systems – so we’re happy to contribute to any work based on privacy, choice, and sustainability in the smart home. After all, creating and sharing knowledge for public good is part of what the foundation exists to do. Such insights have the power to improve the lives of everyone who lives in a smart home – whether they use Home Assistant or any other platform.
 
