@@ -65,7 +65,7 @@ Flexibility here is really about [choice](/papers/choice/), another one of the O
 
 ## What users need from an energy tool
 
-The students turned the findings into six design requirements for energy management in Home Assistant, framed around what Optimizers, Comfort Automators, and Tinkerers each need from the same platform:
+The students turned the findings into six design requirements for energy management in smart home platforms, framed around what Optimizers, Comfort Automators, and Tinkerers each need from the same platform:
 
 1. **Actionable data:** Show money, not percentages, and individual appliances, not the whole house.
 2. **Different motivations:** Support setups built around cost, comfort, or curiosity.
