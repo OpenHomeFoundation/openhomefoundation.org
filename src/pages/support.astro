@@ -1,0 +1,642 @@
+---
+import Base from "../layouts/Base.astro";
+import Icon from "../components/Icon.astro";
+---
+
+<Base
+  title="How you can support our work"
+  description="Contribute to an open source project, shop with our commercial partners, or fund the Open Home Foundation as an organization."
+>
+  <div class="bg-gradient-agreement-header">
+    <section id="support-intro">
+      <div class="container">
+        <div class="poly"><Icon name="poly/poly-thin" /></div>
+        <h1 class="text-center mb-64">How you can support our work</h1>
+        <div class="grid">
+          <div
+            class="column col-s-12 col-m-8 col-m-offset-3 col-l-8 col-l-offset-3 text-center"
+          >
+            <p class="subtitle balance">
+              The Open Home Foundation champions the fundamental principles of
+              privacy, choice, and sustainability for smart homes. There are
+              three ways to help: contribute to a project, shop with our
+              partners, or fund our work as an organization.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="why-support">
+      <div class="container">
+        <h2 class="text-center mb-24">Why support the Open Home Foundation</h2>
+        <div class="grid mb-48">
+          <div class="col-s-12 col-m-8 col-m-offset-3 text-center">
+            <p class="text-secondary balance">
+              People around the world rely on open source to run their smart
+              homes without giving up control. Keeping that software open,
+              private, and well maintained takes sustained funding.
+            </p>
+          </div>
+        </div>
+        <div class="cards grid">
+          <div class="card col-s-12 col-m-6">
+            <div class="card-header">
+              <Icon name="principle-open" />
+              <h3>Keep the open home independent</h3>
+              <p>Protected from buyouts and abandonware.</p>
+            </div>
+            <div class="card-content">
+              <p>
+                The foundation owns more than 250 smart home projects,
+                standards, drivers, and libraries. No company can buy them,
+                close them, or let them die, so they stay open for everyone.
+              </p>
+            </div>
+          </div>
+          <div class="card col-s-12 col-m-6">
+            <div class="card-header">
+              <Icon name="foundation-support" />
+              <h3>Fund the people who build it</h3>
+              <p>Full-time work on open source.</p>
+            </div>
+            <div class="card-content">
+              <p>
+                Your support helps pay more than 50 full-time employees working
+                on Home Assistant, ESPHome, Music Assistant, and the standards
+                and libraries behind them.
+              </p>
+            </div>
+          </div>
+          <div class="card col-s-12 col-m-6">
+            <div class="card-header">
+              <Icon name="principle-feedback" />
+              <h3>Strengthen the wider ecosystem</h3>
+              <p>Beyond our own projects.</p>
+            </div>
+            <div class="card-content">
+              <p>
+                We fund and collaborate on projects we don’t own, like WLED,
+                Rhasspy, and Zigbee2MQTT, and support the open source projects
+                our work depends on, like Alpine Linux and Buildroot.
+              </p>
+            </div>
+          </div>
+          <div class="card col-s-12 col-m-6">
+            <div class="card-header">
+              <Icon name="principle-privacy" />
+              <h3>Stand up for the open home</h3>
+              <p>Privacy, choice, and sustainability.</p>
+            </div>
+            <div class="card-content">
+              <p>
+                We advocate for open standards and open source in the smart
+                home, with the public, with policymakers, and with the companies
+                making smart home devices and services.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="grid mt-48">
+          <div class="col-s-12 col-m-8 col-m-offset-3 text-center">
+            <p class="text-secondary balance">
+              See where the money goes in our <a
+                href="/assets/documents/annual-report-2025-11-jun-2026.pdf"
+                target="_blank"
+                rel="noopener noreferrer">2025 Annual Report</a
+              > and our <a
+                href="/assets/documents/budget-2026-23-jun-2026.pdf"
+                target="_blank"
+                rel="noopener noreferrer">2026 budget</a
+              >.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="support-panels">
+    <section id="support-audience" data-audience="individuals" hidden>
+      <div class="container">
+        <div
+          class="audience-switch"
+          role="tablist"
+          aria-label="Ways to support us"
+        >
+          <button
+            type="button"
+            role="tab"
+            id="tab-individuals"
+            aria-controls="panel-individuals"
+            aria-selected="true"
+          >
+            For individuals
+          </button>
+          <button
+            type="button"
+            role="tab"
+            id="tab-organizations"
+            aria-controls="panel-organizations"
+            aria-selected="false"
+            tabindex="-1"
+          >
+            For organizations
+          </button>
+        </div>
+      </div>
+    </section>
+    <div
+      id="panel-individuals"
+      class="bg-primary"
+      role="tabpanel"
+      aria-labelledby="tab-individuals"
+    >
+      <section class="support-panel">
+        <div class="container">
+          <h2 class="text-center mb-24">Shop to support us</h2>
+          <div class="grid mb-48">
+            <div class="col-s-12 col-m-8 col-m-offset-3 text-center">
+              <p class="text-secondary balance">
+                If you're building your smart home, there are three ways to shop
+                that support our work. Partner fees pay the salaries of people
+                working on Open Home Foundation projects and collaborations.
+              </p>
+            </div>
+          </div>
+          <div class="cards grid shop-cards equal-cards mb-96">
+            <div class="card col-s-12 col-m-4">
+              <img
+                src="/assets/images/support/home-assistant-link.webp"
+                alt=""
+                loading="lazy"
+              />
+              <div class="card-header">
+                <p>Home Assistant Link</p>
+              </div>
+              <div class="card-content">
+                <p>
+                  Subscribe to Home Assistant Link for secure remote access,
+                  voice assistants, and more.
+                </p>
+                <a
+                  href="https://www.home-assistant.io/link/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button"
+                >
+                  Subscribe to Link
+                </a>
+              </div>
+            </div>
+            <div class="card col-s-12 col-m-4">
+              <img
+                src="/assets/images/support/home-assistant-hardware.webp"
+                alt=""
+                loading="lazy"
+              />
+              <div class="card-header">
+                <p>Official hardware</p>
+              </div>
+              <div class="card-content">
+                <p>
+                  Buy official Home Assistant or ESPHome products from our
+                  commercial partners.
+                </p>
+                <a href="/supporters/" class="button">Meet our partners</a>
+              </div>
+            </div>
+            <div class="card col-s-12 col-m-4">
+              <img
+                src="/assets/images/support/merch-store.jpg"
+                alt=""
+                loading="lazy"
+              />
+              <div class="card-header">
+                <p>Merch store</p>
+              </div>
+              <div class="card-content">
+                <p>
+                  Browse ethically made apparel and accessories, and grab
+                  something you love.
+                </p>
+                <a
+                  href="https://store.openhomefoundation.org/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button"
+                >
+                  Explore store
+                </a>
+              </div>
+            </div>
+          </div>
+          <h2 class="text-center mb-24">
+            Contribute to an open source project
+          </h2>
+          <div class="grid mb-48">
+            <div class="col-s-12 col-m-8 col-m-offset-3 text-center">
+              <p class="text-secondary balance mb-16">
+                Anyone can contribute code, translations, designs, or
+                documentation to our projects, or to any project that serves
+                smart home privacy, choice, and sustainability. You don’t need
+                to go through the Open Home Foundation to get started.
+              </p>
+              <p class="text-secondary balance">
+                Keep an eye out for our open calls for priority projects that
+                need extra help (<strong>TODO:</strong> link to where open calls are
+                posted). Or support a maintainer directly through GitHub Sponsors,
+                Ko-fi, or another sponsorship platform.
+              </p>
+            </div>
+          </div>
+          <div class="cards grid equal-cards project-cards mb-96">
+            <div class="card col-s-12 col-m-6 col-xl-3">
+              <div class="card-header">
+                <img
+                  src="/assets/images/logo/home-assistant.svg"
+                  alt="Home Assistant"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-content">
+                <p>
+                  The open source home automation platform that puts local
+                  control and privacy first.
+                </p>
+                <a
+                  href="https://contributors.home-assistant.io/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-outline"
+                  aria-label="How to contribute to Home Assistant"
+                >
+                  Contribute
+                </a>
+              </div>
+            </div>
+            <div class="card col-s-12 col-m-6 col-xl-3">
+              <div class="card-header">
+                <img
+                  src="/assets/images/logo/esphome.svg"
+                  alt="ESPHome"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-content">
+                <p>
+                  Low-code firmware that turns ESP32 and other microcontrollers
+                  into custom smart home devices.
+                </p>
+                <a
+                  href="https://developers.esphome.io/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-outline"
+                  aria-label="How to contribute to ESPHome"
+                >
+                  Contribute
+                </a>
+              </div>
+            </div>
+            <div class="card col-s-12 col-m-6 col-xl-3">
+              <div class="card-header">
+                <img
+                  src="/assets/images/logo/music-assistant.svg"
+                  alt="Music Assistant"
+                  loading="lazy"
+                />
+              </div>
+              <div class="card-content">
+                <p>
+                  Music and streaming management for whole home audio, with or
+                  without Home Assistant.
+                </p>
+                <a
+                  href="https://www.music-assistant.io/help/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-outline"
+                  aria-label="How to contribute to Music Assistant"
+                >
+                  Contribute
+                </a>
+              </div>
+            </div>
+            <div class="card col-s-12 col-m-6 col-xl-3">
+              <div class="card-header">
+                <Icon name="foundation" />
+                <p>Other projects</p>
+              </div>
+              <div class="card-content">
+                <p>
+                  More than 250 standards, drivers, and libraries the foundation
+                  looks after.
+                </p>
+                <a
+                  href="/projects/#standards"
+                  class="button button-outline"
+                  aria-label="Browse other projects"
+                >
+                  Browse projects
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="faq faq-light">
+        <div class="container">
+          <h2 class="mb-64">Questions</h2>
+          <div class="grid mb-48">
+            <div class="question col-s-12 col-m-5">
+              <p>Does a partner profit when I buy something from it?</p>
+            </div>
+            <div class="answer col-s-12 col-m-7">
+              <p>
+                Yes. It is one of the compromises involved in the structure
+                we’ve chosen. If you’d rather not support a for-profit partner,
+                contribute directly to one of our projects, or to a project that
+                matches our smart home ideals.
+              </p>
+              <p>
+                <strong>TODO:</strong> how much of a typical purchase reaches the
+                foundation.
+              </p>
+              <p>
+                <a href="/structure/#faq"
+                  >Read the full answer on our structure page</a
+                >.
+              </p>
+            </div>
+          </div>
+          <div class="grid mb-48">
+            <div class="question col-s-12 col-m-5">
+              <p>Can I donate as an individual?</p>
+            </div>
+            <div class="answer col-s-12 col-m-7">
+              <p>
+                No, with some exceptions. If you would like to make a donation
+                of more than CHF 10,000, please reach out to{" "}
+                <a
+                  href="mailto:fundraising@openhomefoundation.org?subject=Donation"
+                  >fundraising@openhomefoundation.org</a
+                > to discuss options. Otherwise, we are not set up to receive smaller
+                donations at the moment, but we’re working on it. Right now, shopping
+                with our partners, contributing to a project, or donating as an organization
+                are the best ways to support our work.
+              </p>
+            </div>
+          </div>
+          <div class="grid mb-48">
+            <div class="question col-s-12 col-m-5">
+              <p>Is the Open Home Foundation a non-profit?</p>
+            </div>
+            <div class="answer col-s-12 col-m-7">
+              <p>
+                Yes. It is a tax-exempt, non-profit <i>Stiftung</i> (“foundation”)
+                based in Switzerland. Our registration number is CHE-416.988.952.{
+                  " "
+                }
+                <a href="/structure/">Read how we are organized</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <div
+      id="panel-organizations"
+      class="bg-dark-blue"
+      role="tabpanel"
+      aria-labelledby="tab-organizations"
+    >
+      <section class="support-panel">
+        <div class="container">
+          <h2 class="text-center mb-24">Get in touch about donating</h2>
+          <div class="grid mb-64">
+            <div class="col-s-12 col-m-8 col-m-offset-3 text-center">
+              <p class="donate-intro balance">
+                We’re looking for organizations that believe in our fight for
+                privacy, choice, and sustainability in the smart home, and want
+                to support it for the long term. You can fund the Open Home
+                Foundation as a whole, or one of our projects.
+              </p>
+            </div>
+          </div>
+          <h3 class="text-center mb-32">Donation tiers for 2026–2027</h3>
+          <div class="cards grid equal-cards tier-cards mb-32">
+            <div class="card col-s-12 col-m-6 col-xl-3">
+              <div class="card-header">
+                <p><span class="tier-badge bronze">Bronze</span></p>
+                <p class="tier-from">from</p>
+                <p class="tier-amount">CHF 10,000</p>
+              </div>
+              <div class="card-content">
+                <ul class="tier-benefits">
+                  <li>Your company name on our Supporters page</li>
+                  <li>A donor badge for your website and socials</li>
+                </ul>
+              </div>
+            </div>
+            <div class="card col-s-12 col-m-6 col-xl-3">
+              <div class="card-header">
+                <p><span class="tier-badge silver">Silver</span></p>
+                <p class="tier-from">from</p>
+                <p class="tier-amount">CHF 25,000</p>
+              </div>
+              <div class="card-content">
+                <ul class="tier-benefits">
+                  <li>Your logo on our Supporters page</li>
+                  <li>A mention in our newsletter</li>
+                  <li>A mention in our Annual Report</li>
+                </ul>
+              </div>
+            </div>
+            <div class="card col-s-12 col-m-6 col-xl-3">
+              <div class="card-header">
+                <p><span class="tier-badge gold">Gold</span></p>
+                <p class="tier-from">from</p>
+                <p class="tier-amount">CHF 50,000</p>
+              </div>
+              <div class="card-content">
+                <ul class="tier-benefits">
+                  <li>Your logo on our Supporters page</li>
+                  <li>Your logo in our newsletter</li>
+                  <li>Recognition on social media</li>
+                  <li>A mention on stage at State of the Open Home</li>
+                </ul>
+              </div>
+            </div>
+            <div class="card col-s-12 col-m-6 col-xl-3">
+              <div class="card-header">
+                <p><span class="tier-badge platinum">Platinum</span></p>
+                <p class="tier-from">from</p>
+                <p class="tier-amount">CHF 100,000</p>
+              </div>
+              <div class="card-content">
+                <ul class="tier-benefits">
+                  <li>Everything in Gold</li>
+                  <li>Your full-color logo in our Annual Report</li>
+                  <li>
+                    Your full-color logo at State of the Open Home, on stage and
+                    on its website
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <p class="donate-note text-center mb-48">
+            Every tier includes a donor badge for your website and socials.
+            Recognition lasts a year from the date of the donation.
+          </p>
+          <div class="card-buttons donate-buttons mb-24">
+            <a
+              href="mailto:fundraising@openhomefoundation.org?subject=Donation"
+              class="button"
+            >
+              Get in touch
+            </a>
+            <a
+              href="/assets/documents/open-home-foundation-donation-tiers-2026-2027-30-nov-2026.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="button button-outline-light"
+            >
+              Download donation tiers (PDF)
+            </a>
+          </div>
+          <p class="donate-note text-center">
+            Or email us at{" "}
+            <a href="mailto:fundraising@openhomefoundation.org?subject=Donation"
+              >fundraising@openhomefoundation.org</a
+            >. <a href="/supporters/">See who already supports us</a>.
+          </p>
+        </div>
+      </section>
+      <section class="faq">
+        <div class="container">
+          <h2 class="mb-64">Questions</h2>
+          <div class="grid mb-48">
+            <div class="question col-s-12 col-m-5">
+              <p>Is the Open Home Foundation a non-profit?</p>
+            </div>
+            <div class="answer col-s-12 col-m-7">
+              <p>
+                Yes. It is a tax-exempt, non-profit <i>Stiftung</i> (“foundation”)
+                based in Switzerland. Our registration number is CHE-416.988.952.{
+                  " "
+                }
+                <a href="/structure/">Read how we are organized</a>.
+              </p>
+            </div>
+          </div>
+          <div class="grid mb-48">
+            <div class="question col-s-12 col-m-5">
+              <p>Is my organization’s donation tax-deductible?</p>
+            </div>
+            <div class="answer col-s-12 col-m-7">
+              <p>
+                In Switzerland, your donation is tax-exempt according to Swiss
+                law. If you need help determining how that applies to your
+                organization, reach out to{" "}
+                <a href="mailto:fundraising@openhomefoundation.org"
+                  >fundraising@openhomefoundation.org</a
+                >.
+              </p>
+              <p>
+                <strong>TODO:</strong> answer for Swiss, EU, and US donors.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="bg-gradient-agreement-header">
+    <section id="more-ways-to-help">
+      <div class="container">
+        <h2 class="text-center mb-64">More ways to help</h2>
+        <div class="cards grid">
+          <div class="card col-s-12 col-m-4">
+            <div class="card-header">
+              <p>Stay in the loop</p>
+            </div>
+            <div class="card-content">
+              <p>
+                Subscribe to the newsletter for news from the foundation and its
+                projects.
+              </p>
+              <a
+                href="https://newsletter.openhomefoundation.org/#/portal/signup"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button button-outline"
+              >
+                <Icon name="inbox" />
+                Subscribe
+              </a>
+            </div>
+          </div>
+          <div class="card col-s-12 col-m-4">
+            <div class="card-header">
+              <p>Follow our work</p>
+            </div>
+            <div class="card-content">
+              <p>Find us on GitHub, Mastodon, and Bluesky.</p>
+              <div class="social-links">
+                <a
+                  aria-label="View Open Home Foundation on GitHub"
+                  href="https://github.com/openhomefoundation"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-icon button-outline"
+                >
+                  <Icon name="github" />
+                </a>
+                <a
+                  aria-label="View Open Home Foundation on Mastodon"
+                  href="https://fosstodon.org/@openhomefoundation"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-icon button-outline"
+                >
+                  <Icon name="mastodon" />
+                </a>
+                <a
+                  aria-label="View Open Home Foundation on Bluesky"
+                  href="https://bsky.app/profile/openhomefoundation.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="button button-icon button-outline"
+                >
+                  <Icon name="bluesky" />
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="card col-s-12 col-m-4">
+            <div class="card-header">
+              <p>Join the team</p>
+            </div>
+            <div class="card-content">
+              <p>See the open roles at the Open Home Foundation.</p>
+              <a
+                href="https://jobs.ashbyhq.com/openhomefoundation/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button button-outline"
+              >
+                See open roles
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    import "../scripts/support-audience.js";
+  </script>
+</Base>

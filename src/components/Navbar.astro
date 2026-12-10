@@ -11,6 +11,7 @@ const researchActive = path.startsWith("/research/");
 const resourcesActive =
   researchActive || path === "/documents/" || path.startsWith("/papers/") || path === "/media-room/";
 const blogActive = path.includes("/blog/");
+const supportActive = path === "/support/";
 ---
 
 <div class="navbar-container">
@@ -52,7 +53,7 @@ const blogActive = path.includes("/blog/");
           <a href="https://store.openhomefoundation.org/" target="_blank">Store</a>
         </li>
       </ul>
-      <a href="/structure/#support-our-work" class="button">Support us</a>
+      <a href="/support/" class="button" aria-current={supportActive ? "page" : undefined}>Support us</a>
       <button
         class="menu-button"
         id="navbar-menu-button"
@@ -102,8 +103,8 @@ const blogActive = path.includes("/blog/");
       <li class="navbar-menu-item">
         <a href="https://store.openhomefoundation.org/" target="_blank">Store</a>
       </li>
-      <li class="navbar-menu-item">
-        <a href="/structure/#support-our-work">Support us</a>
+      <li class:list={["navbar-menu-item", { active: supportActive }]}>
+        <a href="/support/" aria-current={supportActive ? "page" : undefined}>Support us</a>
       </li>
     </ul>
   </div>

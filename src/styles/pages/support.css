@@ -1,0 +1,290 @@
+/* Support page. Its components come from other pages' CSS (the hero from
+   #how-we-are-funded, the cards from #support-panels, the FAQ from #faq via .faq);
+   this file adds the section spacing and the card layouts. */
+
+#more-ways-to-help {
+  padding-top: 100px;
+  padding-bottom: 80px;
+}
+
+#more-ways-to-help .social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+}
+
+#more-ways-to-help .social-links svg {
+  height: 20px;
+}
+
+/* Cards in a row share one height, with their buttons lined up at the
+   bottom. The shop cards also carry an image on top. */
+#support-panels .equal-cards {
+  align-items: stretch;
+}
+
+#support-panels .equal-cards .card {
+  display: flex;
+  flex-direction: column;
+}
+
+#support-panels .equal-cards .card-content {
+  flex: 1;
+}
+
+#support-panels .equal-cards .card-content > .button {
+  margin-top: auto;
+}
+
+#support-panels .shop-cards .card > img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* Contribute card: a 2x2 grid of links to each project's contributor docs. */
+#support-panels .card-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+@media (max-width: 767px) {
+  #support-panels .card-buttons {
+    justify-content: center;
+  }
+}
+
+/* Why support us: icon cards, as in the home page's principles. */
+#why-support {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+#why-support .cards {
+  align-items: stretch;
+}
+
+#why-support .card-header svg {
+  width: 40px;
+  height: 40px;
+  color: var(--primary-color);
+}
+
+#why-support .card-header h3 {
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+#why-support .card-header p {
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--secondary-text-color);
+}
+
+/* Individuals / organizations switch, after the price toggle on
+   home-assistant.io/link/. */
+#support-audience .audience-switch {
+  display: flex;
+  gap: 8px;
+  width: fit-content;
+  margin-inline: auto;
+  padding: 4px;
+  border-radius: 80px;
+  box-shadow: inset 0 0 0 1px rgba(9, 41, 59, 0.15);
+}
+
+#support-audience .audience-switch [role="tab"] {
+  padding: 8px 24px;
+  border: 1px solid transparent;
+  border-radius: 80px;
+  background: transparent;
+  color: var(--primary-text-color);
+  font-family: Biotif;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  transition:
+    background-color 180ms ease-in-out,
+    border-color 180ms ease-in-out,
+    color 180ms ease-in-out;
+}
+
+#support-audience .audience-switch [role="tab"][aria-selected="true"] {
+  background: var(--dark-blue-color);
+  border-color: var(--dark-blue-color);
+  color: var(--light-grey-color);
+}
+
+#support-audience .audience-switch [role="tab"][aria-selected="false"]:hover {
+  border-color: var(--dark-blue-color);
+}
+
+#support-audience .audience-switch [role="tab"]:focus-visible {
+  outline: 3px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+#support-audience .audience-switch [role="tab"] {
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  #support-audience .audience-switch [role="tab"] {
+    padding: 8px 16px;
+  }
+}
+
+/* The switch sits on its own band, colored like the selected panel, so it
+   reads as the top of that panel. */
+#support-audience {
+  padding-top: 100px;
+  padding-bottom: 0;
+  background: var(--primary-background-color);
+}
+
+#support-audience[data-audience="organizations"] {
+  background: var(--dark-blue-color);
+}
+
+#support-audience[data-audience="organizations"] .audience-switch {
+  box-shadow: inset 0 0 0 1px rgba(237, 236, 237, 0.3);
+}
+
+#support-audience[data-audience="organizations"] .audience-switch [role="tab"] {
+  color: var(--on-dark-color);
+}
+
+#support-audience[data-audience="organizations"]
+  .audience-switch
+  [role="tab"][aria-selected="true"] {
+  background: var(--light-grey-color);
+  border-color: var(--light-grey-color);
+  color: var(--primary-text-color);
+}
+
+#support-audience[data-audience="organizations"]
+  .audience-switch
+  [role="tab"][aria-selected="false"]:hover {
+  border-color: var(--light-grey-color);
+}
+
+#support-panels .support-panel {
+  padding-top: 100px;
+}
+
+#support-audience:not([hidden]) ~ [role="tabpanel"] .support-panel {
+  padding-top: 48px;
+}
+
+/* Organizations panel: dark band. Cards get an opaque content background,
+   because the translucent default turns muddy on dark blue; the header keeps
+   its light grey, so they read like the site's other cards. */
+#panel-organizations .support-panel h2 {
+  color: var(--on-dark-color);
+}
+
+#panel-organizations .card {
+  background: var(--white-color);
+}
+
+/* Individuals panel: the FAQ on a bright band. */
+.faq-light h2 {
+  color: var(--primary-text-color);
+}
+
+.faq-light .question {
+  color: var(--primary-text-color);
+}
+
+.faq-light .answer {
+  color: var(--secondary-text-color);
+}
+
+/* Donation tiers: one card per tier, amount in large type. */
+#panel-organizations h3,
+#panel-organizations .donate-intro,
+#panel-organizations .donate-note {
+  color: var(--on-dark-color);
+}
+
+#panel-organizations .donate-intro {
+  font-size: 18px;
+}
+
+#panel-organizations h3 {
+  font-size: 24px;
+  font-weight: 500;
+}
+
+/* Tier name as the badge from /supporters (shared .tier-badge rules live in
+   supporters.css). */
+#panel-organizations .tier-badge {
+  display: inline-flex;
+}
+
+#panel-organizations .tier-from {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--secondary-text-color);
+}
+
+#panel-organizations .tier-amount {
+  font-size: 28px;
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--primary-text-color);
+}
+
+#panel-organizations .tier-benefits {
+  width: 100%;
+  padding-left: 20px;
+  list-style: disc;
+  text-align: left;
+}
+
+#panel-organizations .tier-benefits li {
+  margin-bottom: 8px;
+}
+
+#panel-organizations .donate-buttons {
+  justify-content: center;
+}
+
+#panel-organizations .donate-note a {
+  color: var(--on-dark-color);
+  text-decoration-color: currentColor;
+}
+
+/* Contribute: one card per project, logo in the header. */
+/* The project wordmarks are white, made for dark backgrounds (as on
+   /projects), so these headers are dark blue. */
+#support-panels .project-cards .card-header {
+  background: var(--dark-blue-color);
+  color: var(--on-dark-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 128px;
+}
+
+#support-panels .project-cards .card-header img {
+  height: 32px;
+  max-width: 100%;
+  margin-bottom: 0;
+}
+
+#support-panels .project-cards .card-header svg {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 0;
+  fill: var(--primary-color);
+}
+
+#support-panels .project-cards .card-header p {
+  margin-top: 4px;
+}

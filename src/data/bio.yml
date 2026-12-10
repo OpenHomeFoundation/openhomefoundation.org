@@ -149,7 +149,7 @@ sections:
       - label: Subscribe to the newsletter
         url: https://newsletter.openhomefoundation.org/#/portal/signup
       - label: Ways to support our work
-        url: /structure/#support-our-work
+        url: /support/
       - label: Our commercial partners
         url: /supporters/
 
