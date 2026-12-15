@@ -14,6 +14,10 @@ Everything we do at the Open Home Foundation is made possible by people choosing
 
 We’re thrilled to announce that Jonas Niesner and Gabriel Lackermeier, the creators of [OpenDisplay](https://opendisplay.org/), have donated their open standard for wireless e-paper displays to the Open Home Foundation&nbsp;🎉
 
+<img src="/assets/images/blog/a-new-home-for-opendisplay/image1.webp" alt="The OpenDisplay logo: a black outline of a rectangular screen, with the words OpenDisplay.org breaking through its lower edge, Open in light blue and Display.org in black." style="border: 0;box-shadow: none;">
+
+_OpenDisplay is now officially part of the Open Home Foundation._
+
 <!--more-->
 
 ## Meet the makers of OpenDisplay
