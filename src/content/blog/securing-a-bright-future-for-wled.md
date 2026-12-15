@@ -1,6 +1,8 @@
 ---
 title: "Securing a bright future for WLED"
 description: "With millions of downloads, WLED was ripe for selling. Instead the lighting project’s creator, Christian Schwinne, has donated it to us. Here he tells us why."
+og_image: /assets/images/blog/securing-a-bright-future-for-wled/og.webp
+card_image: /assets/images/blog/securing-a-bright-future-for-wled/card.webp
 hide_header_image: true
 comments: true
 date: 2026-12-15
