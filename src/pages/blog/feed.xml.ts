@@ -1,5 +1,6 @@
 import type { APIRoute } from "astro";
 import { authorDisplay, getSortedPosts, postUrl } from "../../lib/blog";
+import { feedHtml } from "../../lib/feed-html.mjs";
 import { SITE_URL } from "../../lib/site";
 
 const escapeXml = (text: string) =>
