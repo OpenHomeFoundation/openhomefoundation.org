@@ -35,7 +35,8 @@ export const GET: APIRoute = async () => {
     <summary>${escapeXml(post.data.description)}</summary>`
         : ""
     }
-    <content type="html"><![CDATA[${post.rendered?.html ?? ""}]]></content>
+
+    <content type="html"><![CDATA[${feedHtml(post.rendered?.html ?? "", SITE_URL)}]]>
   </entry>`;
     })
     .join("");
