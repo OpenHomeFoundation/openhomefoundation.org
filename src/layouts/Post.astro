@@ -23,6 +23,9 @@ const authors = (author ?? []).map((slug) => ({ slug, author: AUTHORS[slug] }));
 const minutes = external_url ? undefined : readingTime(post);
 const og = ogImage(post);
 const showComments = comments && IS_PRODUCTION;
+// Deploy previews and branch deploys never load Discourse comments, so say they
+// are on rather than leave reviewers guessing.
+const showCommentsNotice = comments && !IS_PRODUCTION && !external_url;
 const discourseEmbedUrl = `${SITE_URL}${postUrl(post)}`;
 ---
 
@@ -72,7 +75,7 @@ const discourseEmbedUrl = `${SITE_URL}${postUrl(post)}`;
         }
         <div class="grid">
           <div class="col-s-12 col-m-8 col-m-offset-3">
-            <article class:list={["post", "content", { "mb-128": !showComments }]}>
+            <article class:list={["post", "content", { "mb-128": !showComments && !showCommentsNotice }]}>
               <slot />
               {
                 external_url && (
@@ -91,6 +94,13 @@ const discourseEmbedUrl = `${SITE_URL}${postUrl(post)}`;
                   // sends readers straight to the original article.
                   window.location.replace(external_url);
                 </script>
+              )
+            }
+            {
+              showCommentsNotice && (
+                <p class="comments-notice mb-128" role="note">
+                  Comments will be enabled when deployed.
+                </p>
               )
             }
             {
