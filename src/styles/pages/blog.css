@@ -590,3 +590,12 @@
 #post .content .accordion li:last-child {
   margin-bottom: 8px;
 }
+
+#post .comments-notice {
+  padding: 16px 24px;
+  border: 1px dashed var(--grey-color);
+  border-radius: 1rem;
+  background-color: var(--secondary-background-color);
+  color: var(--secondary-text-color);
+  text-align: center;
+}
