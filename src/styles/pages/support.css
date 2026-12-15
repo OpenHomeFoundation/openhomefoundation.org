@@ -288,3 +288,10 @@
 #support-panels .project-cards .card-header p {
   margin-top: 4px;
 }
+
+/* Headlines the intro links to: leave room for the fixed navbar. */
+#shop,
+#contribute,
+#donate {
+  scroll-margin-top: 120px;
+}

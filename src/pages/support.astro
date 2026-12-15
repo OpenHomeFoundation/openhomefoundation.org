@@ -19,8 +19,11 @@ import Icon from "../components/Icon.astro";
             <p class="subtitle balance">
               The Open Home Foundation champions the fundamental principles of
               privacy, choice, and sustainability for smart homes. There are
-              three ways to help: contribute to a project, shop with our
-              partners, or fund our work as an organization.
+              three ways to help: <a href="#contribute"
+                >contribute to a project</a
+              >,
+              <a href="#shop">shop with our partners</a>, or
+              <a href="#donate">fund our work as an organization</a>.
             </p>
           </div>
         </div>
@@ -153,7 +156,7 @@ import Icon from "../components/Icon.astro";
     >
       <section class="support-panel">
         <div class="container">
-          <h2 class="text-center mb-24">Shop to support us</h2>
+          <h2 id="shop" class="text-center mb-24">Shop to support us</h2>
           <div class="grid mb-48">
             <div class="col-s-12 col-m-8 col-m-offset-3 text-center">
               <p class="text-secondary balance">
@@ -230,7 +233,7 @@ import Icon from "../components/Icon.astro";
               </div>
             </div>
           </div>
-          <h2 class="text-center mb-24">
+          <h2 id="contribute" class="text-center mb-24">
             Contribute to an open source project
           </h2>
           <div class="grid mb-48">
@@ -412,7 +415,9 @@ import Icon from "../components/Icon.astro";
     >
       <section class="support-panel">
         <div class="container">
-          <h2 class="text-center mb-24">Get in touch about donating</h2>
+          <h2 id="donate" class="text-center mb-24">
+            Get in touch about donating
+          </h2>
           <div class="grid mb-64">
             <div class="col-s-12 col-m-8 col-m-offset-3 text-center">
               <p class="donate-intro balance">
