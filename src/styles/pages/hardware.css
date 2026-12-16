@@ -18,10 +18,18 @@
   font-weight: 300;
 }
 
-#hardware-page p.subtitle a,
+#hardware-page p.subtitle a {
+  color: inherit;
+}
+
 /* The rotating poly graphic is absolutely positioned; keep content above it. */
 #hardware-page .content,
 #hardware-page h2,
+#hardware-page .product-card {
+  position: relative;
+  z-index: 1;
+}
+
 #hardware-page .product-grid {
   row-gap: 24px;
 }
