@@ -29,13 +29,28 @@
   transition: background-color 0.3s;
 }
 
-#supporters .standard-card .tags span.gold {
+#supporters .standard-card .tags span.gold,
+.tier-badge.gold {
   background-color: #E4AC03;
   color: #082739;
 }
 
-#supporters .standard-card .tags span.silver {
+#supporters .standard-card .tags span.silver,
+.tier-badge.silver {
   background-color: #9CA0AB;
+  color: #082739;
+}
+
+/* Not used on /supporters yet; the /support tier cards show all four. */
+#supporters .standard-card .tags span.bronze,
+.tier-badge.bronze {
+  background-color: #CD8B57;
+  color: #082739;
+}
+
+#supporters .standard-card .tags span.platinum,
+.tier-badge.platinum {
+  background-color: #B4C6D0;
   color: #082739;
 }
 
@@ -88,7 +103,8 @@
   gap: 8px;
 }
 
-#supporters .standard-card .tags>span {
+#supporters .standard-card .tags>span,
+.tier-badge {
   display: flex;
   padding: 8px 12px 8px 12px;
   justify-content: center;
@@ -131,7 +147,9 @@
 
 #supporters p.subtitle,
 #who-we-support p.subtitle,
-#powering-our-mission p.subtitle {
+#powering-our-mission p.subtitle,
+#support-intro p.subtitle,
+#how-we-are-funded p.subtitle {
   color: var(--dark-grey-color);
   font-size: 24px;
   font-weight: 300;
