@@ -1,5 +1,6 @@
 import type { APIRoute } from "astro";
 import { authorDisplay, getSortedPosts, postUrl } from "../../lib/blog";
+import { feedHtml } from "../../lib/feed-html.mjs";
 import { SITE_URL } from "../../lib/site";
 
 const escapeXml = (text: string) =>
@@ -34,7 +35,7 @@ export const GET: APIRoute = async () => {
     <summary>${escapeXml(post.data.description)}</summary>`
         : ""
     }
-    <content type="html"><![CDATA[${post.rendered?.html ?? ""}]]></content>
+    <content type="html"><![CDATA[${feedHtml(post.rendered?.html ?? "", SITE_URL)}]]></content>
   </entry>`;
     })
     .join("");
