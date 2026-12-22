@@ -586,8 +586,7 @@
   column-gap: 6px;
 }
 
-a .icon-arrow,
-a > svg,
+.research-link > svg,
 .project-card-cta svg {
   vertical-align: middle;
   margin-left: 2px;
