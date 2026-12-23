@@ -50,7 +50,7 @@ An inexpensive ESP32 board running <a href="https://esphome.io/" target="_blank"
 
 All of this runs on <a href="https://esphome.io/" target="_blank" rel="noopener noreferrer">ESPHome</a>, which also got easier to use this year. Its dashboard became the new <a href="https://esphome.io/blog/2026/06/17/esphome-2026-6/" target="_blank" rel="noopener noreferrer">Device Builder</a>, where you configure a device visually without having to write any YAML. And the <a href="https://esphome.io/starter-kit/" target="_blank" rel="noopener noreferrer">ESPHome Starter Kit</a>, designed and manufactured by our second commercial partner, <a href="https://apolloautomation.com/" target="_blank" rel="noopener noreferrer">Apollo Automation</a>, gets you started with no soldering or code.
 
-To top it all off, <a href="https://www.sendspin-audio.com/spec/1.0.0-rc2/" target="_blank" rel="noopener noreferrer">Sendspin</a>, our open standard for multi-room audio, is <a href="https://www.music-assistant.io/blog/2026/08/26/music-assistant-2-10/#u-cant-touch-this" target="_blank" rel="noopener noreferrer">approaching its first full version</a>, and can also now stream in as well as out, so the turntable in the living room can play on every speaker in the house.
+To top it all off, <a href="https://www.sendspin-audio.com/" target="_blank" rel="noopener noreferrer">Sendspin</a>, our open standard for multi-room audio, is <a href="https://www.music-assistant.io/blog/2026/08/26/music-assistant-2-10/#u-cant-touch-this" target="_blank" rel="noopener noreferrer">approaching its first full version</a>, and can also now stream in as well as out, so the turntable in the living room can play on every speaker in the house.
 
 ## The experience: Fewer steps, less hunting
 
