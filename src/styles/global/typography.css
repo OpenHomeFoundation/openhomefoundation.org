@@ -46,6 +46,11 @@ p strong {
   font-weight: 600;
 }
 
+em,
+i {
+  font-variation-settings: "ital" 900;
+}
+
 .text-center {
   text-align: center;
 }
