@@ -1,6 +1,6 @@
 ---
 title: "Open standards in 2026: A year of great progress"
-description: "From Matter to Modbus: how a year of open standards work made your smart home easier to run, and the gear you already own easier to keep."
+description: "From Matter to Modbus: how a year of open standards work is making your smart home easier to run, and the gear you already own easier to keep."
 hide_header_image: true
 comments: true
 date: 2026-12-23
@@ -8,11 +8,15 @@ author: [matthias-kerstner]
 category: "Announcements"
 ---
 
-Supporting open standards – the shared rules that let devices from different brands work together locally – is a huge part of how the Open Home Foundation fights for privacy, choice, and sustainability for smart homes. And in 2026, we made *a lot* of progress: Matter got a new engine, Zigbee learned to talk to switches without batteries, locks can now be managed locally, and we added new protocols (the rules themselves, which become open standards once they’re published for all to use) to Home Assistant – all so you’re never trapped inside one company’s ecosystem, and the gear you already own keeps working for years to come.
+Supporting open standards – the shared rules that let devices from different brands work together locally – is a huge part of how the Open Home Foundation fights for privacy, choice, and sustainability for smart homes.
 
 <!--more-->
 
-I’m Matthias Kerstner, Senior Product Manager for integrations and open protocols, and I work within the Ecosystem department. This year, we set out to achieve a few specific goals, and made leaps and bounds on each one. We <a href="https://github.com/OpenHomeFoundation/goals/issues/15" target="_blank" rel="noopener noreferrer">shaped coherent device and protocol support</a>, <a href="https://github.com/OpenHomeFoundation/goals/issues/7" target="_blank" rel="noopener noreferrer">made Home Assistant more approachable</a>, and <a href="https://github.com/OpenHomeFoundation/goals/issues/2" target="_blank" rel="noopener noreferrer">strengthened the ecosystem</a>. In this post, I’ll recap what went into each one, highlighting all the amazing work our staff and community have contributed across three main areas: the technology underneath the standards, the experience on top, and the ecosystem around them.
+And in 2026, we made *a lot* of progress: Matter got a new engine, Zigbee learned to talk to switches without batteries, locks can now be managed locally, and we added new protocols (the rules themselves, which become open standards once they’re published for all to use) to Home Assistant – all so you’re never trapped inside one company’s ecosystem, and the gear you already own keeps working for years to come.
+
+I’m Matthias Kerstner, Senior Product Manager for integrations and open protocols, and I work within the Ecosystem department. This year, we set out to achieve a few specific goals, and made leaps and bounds on each one. We <a href="https://github.com/OpenHomeFoundation/goals/issues/15" target="_blank" rel="noopener noreferrer">shaped coherent device and protocol support</a>, <a href="https://github.com/OpenHomeFoundation/goals/issues/7" target="_blank" rel="noopener noreferrer">made Home Assistant more approachable</a>, and <a href="https://github.com/OpenHomeFoundation/goals/issues/2" target="_blank" rel="noopener noreferrer">strengthened the ecosystem</a>.
+
+In this post, I’ll recap what went into each one, highlighting all the amazing work our staff and community have contributed across three main areas: the technology underneath the standards, the experience on top, and the ecosystem around them.
 
 ## The technology: Bolstering our foundations
 
