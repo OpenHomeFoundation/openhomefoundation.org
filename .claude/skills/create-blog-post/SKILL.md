@@ -162,6 +162,7 @@ which cwebp || sudo apt-get install -y webp
 - **Backticks**: Strip erroneous `\`` characters (preserve code blocks/inline code)
 - **Text content**: Do not change the author's wording, phrasing, or writing style. The blog text should stay as-is. If you spot obvious typos or locale spelling issues (such as British English instead of American English), do not fix them silently — collect them and ask the user for confirmation before applying any changes.
 - **Emojis**: Preserve all emojis that appear in the blog content. Do not strip them out.
+- **Italics and bold**: Keep every `*italic*` and `**bold**` span from the draft. Google Docs often exports them with a space inside the marker (`*a lot *of`, `** bold **`), which Markdown does not render. Move the space outside the marker (`*a lot* of`). Don't convert emphasis to `<em>`/`<strong>` HTML, and don't drop it. If the draft was also read through the Google Drive connector, check that the italics match what Drive shows.
 - **Apostrophes**: All apostrophes in content and front matter must be curly/smart quotes (') not straight apostrophes ('). HTML entities like `&rsquo;` should also be converted to the curly character directly.
 
 ### 6. Build Blog Post
@@ -383,6 +384,10 @@ After the blog post has been created, output a summary to the user covering:
   - Quote/blockquote formatting
   - Heading changes (reformatted, promoted/demoted, bold removed)
   - Escape character cleanup
+
+**Emphasis to check on the preview:**
+
+- List every italic and bold phrase in the post (for example, "*a lot* in the intro"), so the reviewer can check each one renders on the deploy preview. If there are none, say so.
 
 **Proposed text changes (requires user approval):**
 
