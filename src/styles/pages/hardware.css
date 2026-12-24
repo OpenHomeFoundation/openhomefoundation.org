@@ -1,0 +1,100 @@
+/* Official hardware page (/hardware) */
+#hardware-page {
+  padding-top: 150px;
+  padding-bottom: 50px;
+}
+
+#hardware-page h1 {
+  font-family: Biotif;
+  font-size: 56px;
+  line-height: 1.1;
+  padding: 0 16px;
+  font-weight: 600;
+}
+
+#hardware-page p.subtitle {
+  color: var(--dark-grey-color);
+  font-size: 24px;
+  font-weight: 300;
+}
+
+#hardware-page p.subtitle a {
+  color: inherit;
+}
+
+/* The rotating poly graphic is absolutely positioned; keep content above it. */
+#hardware-page .content,
+#hardware-page h2,
+#hardware-page .product-card {
+  position: relative;
+  z-index: 1;
+}
+
+#hardware-page .product-grid {
+  row-gap: 24px;
+}
+
+#hardware-page .product-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 8px;
+  border: 1px solid rgba(237, 236, 237, 0.5);
+  background: rgba(237, 236, 237, 0.3);
+  text-decoration: none;
+  outline: none;
+  transition: background-color 0.3s;
+}
+
+#hardware-page .product-card:hover,
+#hardware-page .product-card:focus-visible {
+  background: rgba(237, 236, 237, 0.75);
+}
+
+#hardware-page .product-image {
+  aspect-ratio: 1200 / 630;
+  overflow: hidden;
+}
+
+#hardware-page .product-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+#hardware-page .product-body {
+  position: relative;
+  padding: 32px;
+  flex-grow: 1;
+}
+
+#hardware-page .product-body > svg {
+  position: absolute;
+  right: 32px;
+  top: 32px;
+  pointer-events: none;
+}
+
+#hardware-page .product-body > svg #arrow_outward_2,
+#hardware-page .product-body > svg rect {
+  fill: var(--dark-blue-color);
+}
+
+#hardware-page .product-card h3 {
+  font-family: Biotif;
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--dark-blue-color);
+  margin-bottom: 16px;
+  padding-right: 40px;
+}
+
+#hardware-page .product-card p {
+  font-family: Biotif;
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--dark-grey-color);
+}
